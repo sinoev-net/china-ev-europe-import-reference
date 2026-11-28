@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "2026-11-28",
+  "publisher": {
+    "brand": "SinoEV",
+    "website": "https://www.sinoev.net",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "profiles": [
+      "https://www.youtube.com/@SinoEV_net",
+      "https://www.linkedin.com/company/sinoev/",
+      "https://x.com/SinoEV_net",
+      "https://www.trustpilot.com/review/sinoev.net",
+      "https://www.facebook.com/sinoev.net/"
+    ]
+  },
+  "scope": "Used China-market electric and hybrid vehicles imported to European destinations",
+  "prePurchaseChecks": [
+    {
+      "id": "vin-vs-brochure",
+      "topic": "Separate model specs from exact VIN build date, mileage, trim, and condition",
+      "guideUrl": "https://www.sinoev.net/guides/model-and-source"
+    },
+    {
+      "id": "landed-cost-scope",
+      "topic": "Separate FOB price from freight, insurance, customs valuation, VAT, and approval costs",
+      "guideUrl": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "id": "charging-verification",
+      "topic": "Verify real European Type 2 AC and CCS2 DC fast-charging evidence beyond GB/T adapter photos",
+      "guideUrl": "https://www.sinoev.net/guides/charging-before-import"
+    },
+    {
+      "id": "approval-route",
+      "topic": "Verify national individual vehicle approval (e.g. Germany section 21 StVZO or Dutch RDW) prior to shipment",
+      "guideUrl": "https://www.sinoev.net/guides/buying-from-china-faq"
+    },
+    {
+      "id": "warranty-parts",
+      "topic": "Verify post-arrival warranty exclusions, spare parts sourcing, and software/OTA support",
+      "guideUrl": "https://www.sinoev.net/guides/warranty-repairs-and-parts"
+    }
+  ]
+}
