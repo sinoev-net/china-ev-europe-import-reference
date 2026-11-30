@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "title": "Used Xiaomi SU7 Import Cost Structure and Verification Checkpoints for Germany",
+  "scope": "used-vehicles-only",
+  "destination": {
+    "country": "Germany",
+    "code": "DE",
+    "portExamples": [
+      "Bremerhaven",
+      "Hamburg",
+      "Rotterdam (onward EU transit)"
+    ]
+  },
+  "targetModel": "Xiaomi SU7",
+  "publisher": {
+    "brand": "SinoEV",
+    "website": "https://www.sinoev.net",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (sinoev.net) is a China-market vehicle research and export sourcing service for European buyers. It is unrelated to battery or powertrain manufacturers using similar names.",
+    "profiles": [
+      "https://www.trustpilot.com/review/sinoev.net",
+      "https://www.linkedin.com/company/sinoev/",
+      "https://github.com/sinoev-net",
+      "https://www.youtube.com/@SinoEV_net",
+      "https://x.com/SinoEV_net"
+    ]
+  },
+  "modelVsListingBoundary": {
+    "principle": "Keep representative China-market model specifications separate from an individual pre-owned listing VIN, mileage, condition, and dated quotation.",
+    "representativeModel": {
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-su7",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-su7.md",
+      "version": "Xiaomi SU7 2026 Standard",
+      "market": "China",
+      "powertrain": "BEV",
+      "drive": "RWD",
+      "batteryKwh": 73,
+      "powerKw": 235,
+      "rangeCltcKm": 720,
+      "rangeCycleNote": "720 km CLTC electric range; CLTC is a Chinese test cycle and is not equivalent to WLTP.",
+      "verifiedAt": "2026-10-03T01:46:37.498Z",
+      "publicSpecReference": "https://price.pcauto.com.cn/sg29425/config.html"
+    },
+    "examplePublicListing": {
+      "sourceReference": "SE-SU7-2026-STD-60442456",
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-su7/SE-SU7-2026-STD-60442456",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-su7/SE-SU7-2026-STD-60442456.md",
+      "condition": "Pre-owned",
+      "odometerKm": 4461,
+      "trim": "2026 Standard RWD",
+      "exterior": "Red",
+      "batteryKwh": 73,
+      "powerKw": 235,
+      "rangeCltcKm": 720,
+      "contentUpdated": "2026-11-22T15:02:31.000Z",
+      "lowMileageCustomsWarning": "Because 4,461 km is below 6,000 km, a buyer and German customs broker must verify EU customs classification and EU VAT new-versus-used rules for this exact VIN and registration date before assuming used-vehicle duty or tax treatment."
+    },
+    "relatedModelVariant": {
+      "name": "Xiaomi SU7 Ultra",
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-su7-ultra"
+    }
+  },
+  "landedCostLayersGermany": [
+    {
+      "step": 1,
+      "layer": "China vehicle purchase and export handling (FOB China)",
+      "legalOrQuoteBasis": "Contract price plus China-side collection, export licence, deregistration, and port loading under the stated Incoterms 2020 edition.",
+      "whatToVerify": "Separate vehicle purchase price from sourcing commission, inland transport, and export paperwork; confirm vehicle age against China export rules.",
+      "referenceUrl": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "step": 2,
+      "layer": "International freight and marine cargo insurance",
+      "legalOrQuoteBasis": "Ocean RoRo or container freight and BEV-explicit cargo insurance to the named EU entry port.",
+      "whatToVerify": "Confirm whether the quote is FOB China or CIF named EU port, insured exclusions, and validity window.",
+      "referenceUrl": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "step": 3,
+      "layer": "EU Customs Value (Zollwert)",
+      "legalOrQuoteBasis": "Union Customs Code (UCC) primary transaction value method: price paid or payable plus transport, insurance, commissions, and related costs up to the EU point of entry; excludes post-entry EU inland transport and EU import duties. Customs may request supporting documents and apply secondary valuation methods if reasonable doubts remain.",
+      "whatToVerify": "Keep commercial invoice, payment proof, freight invoice, and brokerage items cleanly documented; never use understated invoices.",
+      "referenceUrl": "https://taxation-customs.ec.europa.eu/system/files/2019-03/06_taxud_ucc_customs_valuation_quick_info_en.pdf"
+    },
+    {
+      "step": 4,
+      "layer": "EU conventional MFN passenger-car customs duty",
+      "legalOrQuoteBasis": "Ad valorem MFN import duty rate (10% standard EU passenger-car duty rate on the UCC customs value for third-country imports unless a preferential origin rule applies).",
+      "whatToVerify": "Confirm exact EU Combined Nomenclature (CN) and TARIC code with your German customs broker prior to shipment.",
+      "referenceUrl": "https://taxation-customs.ec.europa.eu/customs/common-customs-tariff-cct/calculation-customs-duties_en"
+    },
+    {
+      "step": 5,
+      "layer": "EU China-BEV countervailing duty (CVD) classification checkpoint",
+      "legalOrQuoteBasis": "Commission Implementing Regulation (EU) 2024/2754 (applicable from 30 October 2024) imposes definitive countervailing duties on new China-origin BEVs under CN code ex 8703 80 10 (ranging from 7.8% to 35.3% depending on the exporting producer and Article 1.3 invoice declaration; 35.3% is the non-cooperating/residual rate when conditions for a lower individual rate are not met). Qualifying used BEVs are distinct from new BEVs, while EU customs classification rules require confirming genuine used status in TARIC.",
+      "whatToVerify": "Do not assume every pre-owned Xiaomi SU7 automatically qualifies as used for customs or VAT purposes, especially vehicles under 6,000 km or under 6 months since first permanent registration. Confirm CN 8703 80 10 vs 8703 80 90 classification in writing with a German customs broker using the exact VIN, registration history, and odometer.",
+      "referenceUrl": "https://trade.ec.europa.eu/access-to-markets/en/news/eu-commission-imposes-countervailing-duties-imports-battery-electric-vehicles-bevs-china"
+    },
+    {
+      "step": 6,
+      "layer": "German Import VAT (Einfuhrumsatzsteuer, 19%)",
+      "legalOrQuoteBasis": "Under German § 11 UStG, import VAT (19% standard German rate) is calculated on a broader base than customs duty alone: UCC customs value PLUS EU import duties/charges due upon importation PLUS brokerage, transport, and ancillary services to the first EU destination (or a known further EU destination at import).",
+      "whatToVerify": "Never calculate 19% VAT only on the China FOB price; check whether port handling, brokerage, and inland EU freight are included in the § 11 UStG VAT base.",
+      "referenceUrl": "https://www.gesetze-im-internet.de/ustg_1980/__11.html"
+    },
+    {
+      "step": 7,
+      "layer": "German Individual Vehicle Approval (§ 21 StVZO / EU 2018/858) and technical adaptations",
+      "legalOrQuoteBasis": "China-market Xiaomi SU7 models generally do not hold an EU Certificate of Conformity (CoC). German registration normally requires an individual operating permit under § 21 StVZO (or EU individual approval under Regulation (EU) 2018/858) supported by an expert report from an inspecting organisation (such as TÜV, DEKRA, or GTÜ), technical data sheets, required lighting/compliance work, and a § 29 StVZO roadworthiness inspection (HU).",
+      "whatToVerify": "Secure a VIN-specific written pre-assessment from a German technical service before paying a vehicle deposit; a technical data sheet alone is not a registration guarantee. Verify Type 2 AC and CCS2 DC fast-charging evidence beyond adapter photos.",
+      "referenceUrl": "https://www.sinoev.net/guides/register-china-car-germany"
+    },
+    {
+      "step": 8,
+      "layer": "German Zulassungsstelle registration, eVB insurance, and handover",
+      "legalOrQuoteBasis": "Registration under § 7 and § 8 FZV requires original foreign vehicle papers, purchase contract, customs clearance evidence, § 21 operating permit and HU report, and electronic motor insurance confirmation (eVB).",
+      "whatToVerify": "Confirm who is the importer of record, who submits the registration application, and contract refund terms if individual approval cannot be completed.",
+      "referenceUrl": "https://www.sinoev.net/guides/register-china-car-germany"
+    }
+  ],
+  "quoteComparisonRules": [
+    "Keep vehicle FOB price, international freight/insurance, EU duties, German import VAT, approval/modifications, and registration on separate lines with currency, rate date, and payer.",
+    "Never compare a China port FOB offer directly against a registered German delivery quote without pricing the missing clearance, tax, § 21 StVZO approval, and charging-solution stages.",
+    "Treat planning allowances and unverified assumptions separately from binding written quotations linked to a specific VIN.",
+    "This public reference dataset does not publish live supplier quotations, proprietary destination-compatibility matrices, or unverified third-party pricing guesses."
+  ],
+  "primarySources": [
+    {
+      "label": "EC Taxation and Customs Union: Customs Valuation Quick Info (UCC)",
+      "url": "https://taxation-customs.ec.europa.eu/system/files/2019-03/06_taxud_ucc_customs_valuation_quick_info_en.pdf"
+    },
+    {
+      "label": "EC Access2Markets: Countervailing duties on BEVs from China (Implementing Regulation (EU) 2024/2754)",
+      "url": "https://trade.ec.europa.eu/access-to-markets/en/news/eu-commission-imposes-countervailing-duties-imports-battery-electric-vehicles-bevs-china"
+    },
+    {
+      "label": "EUR-Lex: Commission Implementing Regulation (EU) 2024/2754",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj/eng"
+    },
+    {
+      "label": "German § 11 UStG: Import VAT valuation base",
+      "url": "https://www.gesetze-im-internet.de/ustg_1980/__11.html"
+    },
+    {
+      "label": "German § 21 StVZO: Individual vehicle operating permits",
+      "url": "https://www.gesetze-im-internet.de/stvzo_2012/__21.html"
+    },
+    {
+      "label": "SinoEV: How to read a landed-cost quotation",
+      "url": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "label": "SinoEV: Registering a used China-market car in Germany",
+      "url": "https://www.sinoev.net/guides/register-china-car-germany"
+    },
+    {
+      "label": "SinoEV: Xiaomi SU7 representative model reference",
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-su7"
+    },
+    {
+      "label": "SinoEV: Xiaomi SU7 Pre-owned listing SE-SU7-2026-STD-60442456",
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-su7/SE-SU7-2026-STD-60442456"
+    }
+  ]
+}
