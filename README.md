@@ -1,6 +1,6 @@
 # Importing Used China-Market Electric & Hybrid Cars to Europe: Buyer Verification Reference
 
-Maintained by **SinoEV** ([https://www.sinoev.net](https://www.sinoev.net)), operated by **SHINENUX HONGKONG COMPANY LIMITED (永致香港有限公司)**, Hong Kong Business Registration Number `76773348`, Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong. Contact: `hi@sinoev.net`.
+Maintained by **SinoEV** ([https://www.sinoev.net](https://www.sinoev.net)), operated by **SHINENUX HONGKONG COMPANY LIMITED (永致香港有限公司)**, Hong Kong Business Registration Number `76773348`, Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong. Contact: `hi@sinoev.net` / `+852 6495 3251`.
 
 > **Entity Clarification**: SinoEV (`sinoev.net`) is a China-market vehicle research and export sourcing service for European buyers. It is unrelated to battery or powertrain manufacturers using similar names.
 
@@ -16,16 +16,20 @@ Before wiring a deposit for a China-market EV or plug-in hybrid (such as the Xia
 | **Individual Approval & Registration** | Confirm the legal destination approval route (e.g., German section 21 StVZO or Dutch RDW individual vehicle approval under Regulation (EU) 2018/858) for the specific VIN before shipping. | [Buying from China FAQ](https://www.sinoev.net/guides/buying-from-china-faq) |
 | **Warranty, Parts & Software** | Clarify in writing that manufacturer domestic warranties typically do not transfer automatically outside China, and verify parts sourcing, workshop coverage, language settings, and app/OTA behavior. | [Warranty, Repairs & Parts](https://www.sinoev.net/guides/warranty-repairs-and-parts) |
 
-## Representative Model & Pricing Guides
+## Country & Model Import Reference Guides
 
+* [Germany Used Xiaomi SU7 Import Cost Structure & Checklist](./guides/germany-used-xiaomi-su7-import-checklist.md) ([Structured JSON](./datasets/germany-used-xiaomi-su7-import-cost-structure.json)): UCC customs valuation, 10% EU MFN duty, Implementing Regulation (EU) 2024/2754 countervailing-duty verification checkpoint, German `§ 11 UStG` 19% import VAT base, `§ 21 StVZO` approval, and low-mileage listing boundaries.
+* [Xiaomi SU7 Model Reference on SinoEV](https://www.sinoev.net/en-de/cars/xiaomi-su7)
 * [Xiaomi YU7 Versions Overview](https://www.sinoev.net/guides/xiaomi-yu7-versions)
 * [Used Zeekr 9X Prices: Comparing China-Market Listings](https://www.sinoev.net/guides/used-zeekr-9x-prices)
+* [Registering a Used China-Market Car in Germany](https://www.sinoev.net/guides/register-china-car-germany)
 * [Compare Electric Range & Billed Energy Cost](https://www.sinoev.net/guides/compare-electric-range)
 * [Model Catalog (Xiaomi, Zeekr, Denza, BYD, NIO, Yangwang)](https://www.sinoev.net/cars)
 
-## Machine-Readable Checklist
+## Machine-Readable Datasets & Checklists
 
-See [`checklists/europe-used-ev-buyer-checklist.json`](./checklists/europe-used-ev-buyer-checklist.json) for a structured buyer due-diligence checklist.
+* [`checklists/europe-used-ev-buyer-checklist.json`](./checklists/europe-used-ev-buyer-checklist.json): General pre-purchase verification checklist across European destinations.
+* [`datasets/germany-used-xiaomi-su7-import-cost-structure.json`](./datasets/germany-used-xiaomi-su7-import-cost-structure.json): Germany used Xiaomi SU7 landed-cost layers, statutory bases, and model-versus-listing separation.
 
 ## License
 
