@@ -18,9 +18,10 @@ Before wiring a deposit for a China-market EV or plug-in hybrid (such as the Xia
 
 ## Country & Model Import Reference Guides
 
+* [Netherlands Used Xiaomi YU7 Import Cost Structure, Trim Disambiguation & RDW Checklist](./guides/netherlands-used-xiaomi-yu7-import-checklist.md) ([Structured JSON](./datasets/netherlands-used-xiaomi-yu7-import-cost-structure.json)): Xiaomi YU7 Standard (73 kWh) vs Long Range (96.3 kWh) trim split, 10% EU MFN duty, `C/2025/330` & `(EU) 2024/2754` customs verification, 21% Dutch import BTW, 2026 `EUR 687` EV BPM (`3,000 km` rule), and RDW Lelystad individual approval.
 * [Germany Used Xiaomi SU7 Import Cost Structure & Checklist](./guides/germany-used-xiaomi-su7-import-checklist.md) ([Structured JSON](./datasets/germany-used-xiaomi-su7-import-cost-structure.json)): UCC customs valuation, 10% EU MFN duty, Implementing Regulation (EU) 2024/2754 countervailing-duty verification checkpoint, German `§ 11 UStG` 19% import VAT base, `§ 21 StVZO` approval, and low-mileage listing boundaries.
 * [Xiaomi SU7 Model Reference on SinoEV](https://www.sinoev.net/en-de/cars/xiaomi-su7)
-* [Xiaomi YU7 Versions Overview](https://www.sinoev.net/guides/xiaomi-yu7-versions)
+* [Xiaomi YU7 Model Reference on SinoEV](https://www.sinoev.net/en-de/cars/xiaomi-yu7) & [Xiaomi YU7 Versions Overview](https://www.sinoev.net/guides/xiaomi-yu7-versions)
 * [Used Zeekr 9X Prices: Comparing China-Market Listings](https://www.sinoev.net/guides/used-zeekr-9x-prices)
 * [Registering a Used China-Market Car in Germany](https://www.sinoev.net/guides/register-china-car-germany)
 * [Compare Electric Range & Billed Energy Cost](https://www.sinoev.net/guides/compare-electric-range)
@@ -30,6 +31,7 @@ Before wiring a deposit for a China-market EV or plug-in hybrid (such as the Xia
 
 * [`checklists/europe-used-ev-buyer-checklist.json`](./checklists/europe-used-ev-buyer-checklist.json): General pre-purchase verification checklist across European destinations.
 * [`datasets/germany-used-xiaomi-su7-import-cost-structure.json`](./datasets/germany-used-xiaomi-su7-import-cost-structure.json): Germany used Xiaomi SU7 landed-cost layers, statutory bases, and model-versus-listing separation.
+* [`datasets/netherlands-used-xiaomi-yu7-import-cost-structure.json`](./datasets/netherlands-used-xiaomi-yu7-import-cost-structure.json): Netherlands used Xiaomi YU7 landed-cost layers, `EUR 687` 2026 BPM & `3,000 km` rule, 21% import BTW, RDW Lelystad approval, and YU7 trim/listing disambiguation.
 
 ## License
 
