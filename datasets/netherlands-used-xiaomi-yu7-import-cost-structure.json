@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "title": "Used Xiaomi YU7 Import Cost Structure, Trim Disambiguation, and RDW Checkpoints for the Netherlands",
+  "scope": "used-vehicles-only",
+  "destination": {
+    "country": "Netherlands",
+    "code": "NL",
+    "portExamples": [
+      "Rotterdam",
+      "Amsterdam"
+    ]
+  },
+  "targetModel": "Xiaomi YU7",
+  "publisher": {
+    "brand": "SinoEV",
+    "website": "https://www.sinoev.net",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (sinoev.net) is a China-market vehicle research and export sourcing service for European buyers. It is unrelated to battery or powertrain manufacturers using similar names.",
+    "profiles": [
+      "https://www.trustpilot.com/review/sinoev.net",
+      "https://www.linkedin.com/company/sinoev/",
+      "https://github.com/sinoev-net",
+      "https://www.youtube.com/@SinoEV_net",
+      "https://x.com/SinoEV_net"
+    ]
+  },
+  "modelVsListingBoundary": {
+    "principle": "Keep representative China-market model specifications separate from an individual pre-owned listing VIN, build date, mileage, trim, condition, and dated destination quotation.",
+    "representativeModel": {
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-yu7",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-yu7.md",
+      "version": "Xiaomi YU7 2026 Standard",
+      "market": "China",
+      "body": "SUV",
+      "seats": 5,
+      "powertrain": "BEV",
+      "drive": "RWD",
+      "batteryKwh": 73,
+      "powerKw": 235,
+      "rangeCltcKm": 643,
+      "acceleration0to100s": 5.9,
+      "topSpeedKmh": 220,
+      "rangeCycleNote": "643 km CLTC electric range; CLTC is a Chinese test cycle and is not equivalent to WLTP or European motorway range.",
+      "verifiedAt": "2026-10-03T01:46:37.498Z",
+      "publicSpecReference": "https://price.pcauto.com.cn/sg30518/config.html"
+    },
+    "trimDisambiguation": {
+      "guideUrl": "https://www.sinoev.net/guides/xiaomi-yu7-versions",
+      "markdownUrl": "https://www.sinoev.net/guides/xiaomi-yu7-versions.md",
+      "factoryConfigReference": "https://www.xiaomiev.com/xiaomi/car-config",
+      "reviewedAt": "2026-10-14",
+      "namingPitfall": "Xiaomi's 2025 launch material used the name Standard for the 96.3 kWh, 835 km CLTC rear-wheel-drive entry version. The factory configuration table reviewed on 14 October 2026 separates a 73 kWh Standard from the 96.3 kWh Long Range. Never compare used-listing prices by trim label alone without confirming build date, battery capacity, chemistry, suspension, and wheel setup.",
+      "versions": [
+        {
+          "version": "Standard",
+          "drive": "RWD",
+          "batteryKwh": 73,
+          "chemistry": "LFP",
+          "powerKw": 235,
+          "rangeCltcKm": 643,
+          "airSprings": "Not listed as available",
+          "variableDamping": "Optional",
+          "fastCharge10to80Min": 20,
+          "chargingConditionNote": "Factory note requires a charger rated at least 750 V under Xiaomi test conditions; does not establish European charger compatibility."
+        },
+        {
+          "version": "Long Range",
+          "drive": "RWD",
+          "batteryKwh": 96.3,
+          "chemistry": "LFP",
+          "powerKw": 235,
+          "rangeCltcKm": 835,
+          "airSprings": "Not listed as available",
+          "variableDamping": "Standard",
+          "fastCharge10to80Min": 21,
+          "namingNote": "Matches the battery capacity and CLTC figure of the earlier 2025 Standard launch specification."
+        },
+        {
+          "version": "Pro",
+          "drive": "AWD (two motors)",
+          "batteryKwh": 96.3,
+          "chemistry": "LFP",
+          "powerKw": 365,
+          "rangeCltcKm": 770,
+          "airSprings": "Standard closed dual-chamber air springs",
+          "variableDamping": "Standard",
+          "fastCharge10to80Min": 21
+        },
+        {
+          "version": "Max",
+          "drive": "AWD (two motors)",
+          "batteryKwh": 101.7,
+          "chemistry": "Ternary lithium-ion",
+          "powerKw": 508,
+          "rangeCltcKm": 760,
+          "airSprings": "Standard closed dual-chamber air springs",
+          "variableDamping": "Standard",
+          "fastCharge10to80Min": 12
+        },
+        {
+          "version": "GT",
+          "drive": "AWD (two motors)",
+          "batteryKwh": 101.7,
+          "chemistry": "Ternary lithium-ion",
+          "powerKw": 738,
+          "rangeCltcKm": 705,
+          "rangeWithPilotSport5Km": 650,
+          "airSprings": "Standard closed dual-chamber air springs",
+          "variableDamping": "Standard dual-valve CDC dampers",
+          "fastCharge10to80Min": 12
+        }
+      ]
+    },
+    "examplePublicListings": [
+      {
+        "sourceReference": "SE-YU7-2025-MAX-4000",
+        "url": "https://www.sinoev.net/en-de/cars/xiaomi-yu7/SE-YU7-2025-MAX-4000",
+        "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-yu7/SE-YU7-2025-MAX-4000.md",
+        "condition": "Pre-owned",
+        "odometerKm": 4000,
+        "trim": "2025 AWD Max",
+        "exterior": "Pearl White",
+        "interior": "Iris Purple",
+        "seats": 5,
+        "batteryKwh": 101.7,
+        "powerKw": 508,
+        "rangeCltcKm": 760,
+        "contentUpdated": "2026-11-28T11:58:25.000Z",
+        "thresholdWarning": "Odometer is 4,000 km: above the Belastingdienst 3,000 km used-car BPM benchmark, but below the 6,000 km threshold in EU Combined Nomenclature Explanatory Notes C/2025/330. A licensed Dutch customs broker must verify EU customs classification and anti-subsidy treatment for this exact VIN and registration date before purchase."
+      },
+      {
+        "sourceReference": "AH-YU7-2025-RWD-480",
+        "url": "https://www.sinoev.net/en-de/cars/xiaomi-yu7/AH-YU7-2025-RWD-480",
+        "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-yu7/AH-YU7-2025-RWD-480.md",
+        "condition": "Pre-owned",
+        "odometerKm": 480,
+        "trim": "2025 Long-Range RWD Edition",
+        "exterior": "Blue",
+        "interior": "Unconfirmed",
+        "batteryKwh": 96.3,
+        "powerKw": 235,
+        "rangeCltcKm": 835,
+        "contentUpdated": "2026-11-04T12:21:51.000Z",
+        "thresholdWarning": "Odometer is 480 km: below both the Belastingdienst 3,000 km used-car BPM benchmark and the 6,000 km EU customs threshold in C/2025/330. Do not assume used-vehicle customs tariff classification or used-car BPM depreciation without written confirmation from a Dutch customs and BPM specialist."
+      }
+    ]
+  },
+  "landedCostLayersNetherlands": [
+    {
+      "step": 1,
+      "layer": "China vehicle purchase and export handling (FOB China)",
+      "legalOrQuoteBasis": "Negotiated vehicle purchase price plus China-side inspection, domestic deregistration, export licence formalities, and loading under stated Incoterms 2020.",
+      "whatToVerify": "Separate vehicle cost from sourcing fees and port logistics; confirm export eligibility and original Chinese registration date.",
+      "referenceUrl": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "step": 2,
+      "layer": "International freight and marine cargo insurance to the Netherlands",
+      "legalOrQuoteBasis": "Ocean container or RoRo shipping to Rotterdam or Amsterdam and BEV-explicit marine insurance.",
+      "whatToVerify": "Confirm whether the quote is FOB China or CIF Dutch port, insured exclusions for high-voltage batteries, and quote validity window.",
+      "referenceUrl": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "step": 3,
+      "layer": "EU Customs Value (Douanewaarde)",
+      "legalOrQuoteBasis": "Union Customs Code (UCC) transaction value method: price paid or payable plus transport, insurance, commissions, and related costs up to entry into the EU customs territory; excludes post-entry EU inland transport and EU import duties.",
+      "whatToVerify": "Provide transparent commercial invoice, payment proof, and freight documentation; customs authorities may apply secondary valuation if reasonable doubts remain.",
+      "referenceUrl": "https://taxation-customs.ec.europa.eu/system/files/2019-03/06_taxud_ucc_customs_valuation_quick_info_en.pdf"
+    },
+    {
+      "step": 4,
+      "layer": "EU conventional MFN passenger-car customs duty (10%)",
+      "legalOrQuoteBasis": "Standard EU passenger-car MFN import duty of 10% on the UCC customs value for third-country imports without preferential origin (same rate for new and used passenger cars under HS/CN 8703).",
+      "whatToVerify": "Confirm exact 10-digit CN/TARIC classification with a Dutch customs broker prior to dispatch.",
+      "referenceUrl": "https://www.kvk.nl/en/international/importing-cars-and-car-parts/"
+    },
+    {
+      "step": 5,
+      "layer": "EU BEV countervailing-duty verification checkpoint (Regulation (EU) 2024/2754 and C/2025/330)",
+      "legalOrQuoteBasis": "Implementing Regulation (EU) 2024/2754 imposes definitive countervailing duties (up to 35.3% residual rate for non-cooperating producers) on imports of NEW battery-electric passenger vehicles from China under ex 8703 80 10. EU Combined Nomenclature Explanatory Notes C/2025/330 define a vehicle as used only when it is permanently registered for more than 6 months AND driven more than 6,000 km.",
+      "whatToVerify": "Never assume a 0% countervailing duty solely from a used listing label. Obtain written broker confirmation of the exact TARIC classification for the specific VIN, registration age, and odometer before shipment.",
+      "referenceUrl": "https://eur-lex.europa.eu/eli/C/2025/330/oj/eng"
+    },
+    {
+      "step": 6,
+      "layer": "Dutch 21% import VAT (BTW) at Customs",
+      "legalOrQuoteBasis": "Non-EU imports entering the Netherlands are subject to 21% Dutch import VAT calculated on the customs value plus import duties and applicable customs-entry charges, regardless of whether the vehicle is new or used. Do not confuse intra-EU 6-month / 6,000 km VAT transfer rules with non-EU imports.",
+      "whatToVerify": "Check whether private purchase (non-deductible 21% BTW) or business import with an Article 23 deferment permit applies; confirm currency conversion basis.",
+      "referenceUrl": "https://www.kvk.nl/en/international/importing-cars-and-car-parts/"
+    },
+    {
+      "step": 7,
+      "layer": "Dutch 2026 passenger-car BPM (Belastingdienst)",
+      "legalOrQuoteBasis": "Zero-emission passenger cars (0 g/km CO2) are no longer BPM-exempt. Under the official 2026 Belastingdienst tariff table, the gross BPM base in the 0 to 77 g/km bracket is EUR 687. Under Belastingdienst rules, a passenger car is considered used for BPM depreciation once it has driven 3,000 km or more (koerslijst, taxatierapport, or forfaitaire tabel), while historical date-of-first-admission rates may apply.",
+      "whatToVerify": "Confirm date of first admission (datum eerste toelating), odometer vs the 3,000 km threshold, and whether EUR 687 gross BPM or prior-year tariff applies.",
+      "referenceUrl": "https://www.belastingdienst.nl/wps/wcm/connect/en/bpm/content/calculate-bpm-passenger-car"
+    },
+    {
+      "step": 8,
+      "layer": "Dutch RDW individual vehicle approval (Individuele goedkeuring) and registration",
+      "legalOrQuoteBasis": "Because China-market Xiaomi YU7 vehicles lack European whole-vehicle type approval (WVTA / CoC), RDW must approve each vehicle individually before Dutch plates are issued. Private imports without EU approval documents typically require technical testing at the RDW test centre in Lelystad, after customs clearance and before BPM declaration and plate issuance. RDW bills inspection fees even if the vehicle is rejected.",
+      "whatToVerify": "Engage an RDW homologation specialist and consult RDW Technical Knowledge Centre (+31 88 008 7477, option 2) before buying; confirm lighting, rear fog lamp, side indicators, E-marked tyres, acoustic/EMC conformity, and destination Type 2 AC / CCS2 DC charging readiness.",
+      "referenceUrl": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved"
+    }
+  ],
+  "vatVsBpmVsCustomsBoundaryComparison": [
+    {
+      "regime": "EU Customs Chapter 87 (C/2025/330 & (EU) 2024/2754)",
+      "usedThreshold": "Permanently registered > 6 months AND driven > 6,000 km",
+      "impact": "Determines new (ex 8703 80 10, subject to EU 2024/2754 CVD) vs used passenger EV tariff classification."
+    },
+    {
+      "regime": "Dutch Import VAT (BTW) on Non-EU Imports",
+      "usedThreshold": "No used-vehicle exemption at border",
+      "impact": "21% Dutch import VAT applies to non-EU vehicle imports upon EU/NL entry regardless of whether the car is > 6 months / > 6,000 km."
+    },
+    {
+      "regime": "Dutch BPM Depreciation (Belastingdienst)",
+      "usedThreshold": "Considered used at 3,000 km or more",
+      "impact": "Allows depreciation discount on the EUR 687 (2026 0 g/km BEV tariff) gross BPM base upon Dutch registration."
+    }
+  ],
+  "brokerComparisonCriteria": [
+    "Legal entity transparency: verify full corporate registration, jurisdiction, and written seller vs importer-of-record role (e.g., SinoEV operated by SHINENUX HONGKONG COMPANY LIMITED, HK BRN 76773348).",
+    "VIN-specific itemized quote: reject flat advertised prices that bundle or omit customs valuation, 10% duty, 21% Dutch BTW, BPM, or Lelystad testing fees.",
+    "Model vs listing separation: require proof of exact build date, battery capacity (73 kWh vs 96.3 kWh vs 101.7 kWh), mileage, and accident/battery health.",
+    "Written RDW Lelystad pathway: demand clarity on whether the provider or an independent Dutch partner handles technical modifications and individual approval.",
+    "Charging and software clarity: insist on tested European Type 2 AC / CCS2 DC evidence rather than a passive adapter photo, plus written terms on OTA, navigation, and app binding."
+  ],
+  "primarySources": [
+    {
+      "name": "Belastingdienst: How do I calculate BPM for a passenger car? (2026 tariff EUR 687 for 0 g/km & 3,000 km rule)",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/en/bpm/content/calculate-bpm-passenger-car"
+    },
+    {
+      "name": "Belastingdienst: Bpm berekenen voor een personenauto (NL)",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/bpm/content/personenauto-bpm-tarief-berekenen"
+    },
+    {
+      "name": "Belastingdienst: Afschrijving met koerslijst, taxatierapport of forfaitaire tabel",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/nl/bpm/content/bpm-afschrijving-koerslijst-taxatierapport-forfaitaire-tabel"
+    },
+    {
+      "name": "RDW: Getting a car, motorcycle or moped from outside the EU approved (Lelystad individual approval)",
+      "url": "https://www.rdw.nl/en/import-export-transit/approval-for-import-outside-europe/getting-a-car-motorcycle-or-moped-from-outside-the-eu-approved"
+    },
+    {
+      "name": "KVK Netherlands: Importing cars and car parts (Non-EU customs duty, HS 8703, 21% import VAT)",
+      "url": "https://www.kvk.nl/en/international/importing-cars-and-car-parts/"
+    },
+    {
+      "name": "EUR-Lex: Explanatory Notes to the Combined Nomenclature C/2025/330 (>6 months AND >6,000 km)",
+      "url": "https://eur-lex.europa.eu/eli/C/2025/330/oj/eng"
+    },
+    {
+      "name": "EUR-Lex: Commission Implementing Regulation (EU) 2024/2754 (Consolidated 2026)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:02024R2754-20260211"
+    },
+    {
+      "name": "European Commission UCC Customs Valuation Quick Info",
+      "url": "https://taxation-customs.ec.europa.eu/system/files/2019-03/06_taxud_ucc_customs_valuation_quick_info_en.pdf"
+    },
+    {
+      "name": "SinoEV Xiaomi YU7 Model Reference",
+      "url": "https://www.sinoev.net/en-de/cars/xiaomi-yu7"
+    },
+    {
+      "name": "SinoEV Guide: Xiaomi YU7 versions (Standard, Long Range, Pro, Max or GT?)",
+      "url": "https://www.sinoev.net/guides/xiaomi-yu7-versions"
+    },
+    {
+      "name": "SinoEV Guide: How to Read a Landed Quote",
+      "url": "https://www.sinoev.net/guides/read-a-landed-quote"
+    }
+  ]
+}
