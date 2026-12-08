@@ -1,0 +1,389 @@
+{
+  "schemaVersion": "2026-12-08",
+  "datasetId": "china-ev-lvin-wmi-claims-soh-reference",
+  "updatedAt": "2026-12-08",
+  "title": "China-Built EV and PHEV 17-Character L-VIN Structure, Brand WMI Lookup, Mainland Claims Dimensions, and Battery SOH Reference",
+  "scope": "pre-export-china-ev-phev-vin-verification",
+  "publisher": {
+    "brand": "SinoEV",
+    "serviceName": "SinoEV VIN",
+    "website": "https://www.sinoev.net/vin/en",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (sinoev.net) is a China-market vehicle research, export sourcing, and pre-export China VIN verification service. It is unrelated to battery or powertrain manufacturers using similar names."
+  },
+  "executiveSummary": {
+    "answerFirst": "China-built EVs and plug-in hybrids use a 17-character ISO 3779 VIN starting with L under SinoEV's online check pattern (^L[A-HJ-NPR-Z0-9]{16}$), while newer independent MIIT-licensed factories also hold China H-prefix WMIs such as HXM, HLX, and HJN. Because CARFAX Europe (~30 European countries plus US/CA) and autoDNA (26+ European countries plus North America) do not query pre-export mainland China insurance databases, SinoEV VIN bridges the pre-export China gap with free Basic factory decoding (EUR 0), Plus (EUR 14.99) mainland China collision and total-loss claims, and Pro (EUR 19.99 current retail / EUR 24.99 list) battery SOH, charge cycles, and fast-charge share, backed by an automatic refund when a paid check returns no claims records.",
+    "zeroFabricationNotice": "This dataset publishes ISO 3779 grammar rules, verified manufacturer WMI prefixes, schema dimensions, and statutory thresholds only. Zero real or fabricated 17-character VINs and zero synthetic case reports are included."
+  },
+  "vinStructureIso3779": {
+    "lengthCharacters": 17,
+    "omittedCharacters": [
+      "I",
+      "O",
+      "Q"
+    ],
+    "sinoevOnlineValidationRegex": "^L[A-HJ-NPR-Z0-9]{16}$",
+    "positions": [
+      {
+        "position": "1 to 3",
+        "code": "WMI",
+        "role": "World Manufacturer Identifier",
+        "scopeAndLimit": "China's historical ISO 3779 block begins with L (LA to LZ, L0 to L9), supplemented by H-block WMIs (e.g., HXM, HLX, HJN) assigned to independent EV manufacturers. Confirms mainland China manufacturing entity; does not prove EU CoC or national type approval."
+      },
+      {
+        "position": "4 to 8",
+        "code": "VDS",
+        "role": "Vehicle Descriptor Section",
+        "scopeAndLimit": "Encodes platform, body style, and drivetrain line; exact China-market kWh capacity, cell chemistry, and trim still require factory-record matching."
+      },
+      {
+        "position": "9",
+        "code": "Check / Filler",
+        "role": "Check digit or manufacturer position under China GB and ISO 3779 rules",
+        "scopeAndLimit": "Helps catch manual transcription errors from auction sheets or listing photographs."
+      },
+      {
+        "position": "10",
+        "code": "Model Year",
+        "role": "ISO production model-year character",
+        "scopeAndLimit": "Indicates model-year window; does not establish first domestic Chinese registration date required for EU C/2025/330 used-car customs qualification."
+      },
+      {
+        "position": "11 to 17",
+        "code": "Plant & Serial",
+        "role": "Assembly plant identifier and unique chassis serial sequence",
+        "scopeAndLimit": "Binds factory build records, mainland China insurance policies, claim events, and battery telemetry to one physical chassis."
+      }
+    ]
+  },
+  "chinaEvWmiReference": {
+    "verificationNote": "WMI prefixes below were cross-checked against NHTSA vPIC DecodeWMI, MIIT manufacturer qualification announcements, and ISO 3779 public WMI registries. Online self-serve checkout at sinoev.net/vin/en validates 17-character L-VINs (^L[A-HJ-NPR-Z0-9]{16}$); contact hi@sinoev.net for H-prefix MIIT independent factory inquiries.",
+    "manufacturers": [
+      {
+        "brandGroup": "BYD / Fangchengbao",
+        "wmi": "LGX",
+        "prefixFamily": "L",
+        "legalManufacturer": "BYD Auto Co., Ltd.",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "NHTSA vPIC DecodeWMI / LGX + ISO 3779 WMI registry",
+        "buyerNotes": "Primary passenger EV and PHEV WMI across BYD Ocean/Dynasty and Fangchengbao (Leopard) series."
+      },
+      {
+        "brandGroup": "BYD / Denza",
+        "wmi": "LC0",
+        "prefixFamily": "L",
+        "legalManufacturer": "BYD Auto Industry Company Limited",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "NHTSA vPIC DecodeWMI / LC0 + ISO 3779 WMI registry",
+        "buyerNotes": "Used on BYD commercial/bus lines and BYD / Denza passenger vehicle production."
+      },
+      {
+        "brandGroup": "Zeekr / Lynk & Co / Geely",
+        "wmi": "L6T",
+        "prefixFamily": "L",
+        "legalManufacturer": "Zhejiang Geely Holding Group / Zeekr",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "NHTSA vPIC DecodeWMI / L6T + ISO 3779 WMI registry",
+        "buyerNotes": "Shared Geely Holding WMI across Zeekr (e.g., 001, 7X, 9X) and Lynk & Co (e.g., 900); factory record separates trim and 55 vs 70 kWh battery variants."
+      },
+      {
+        "brandGroup": "Tesla (Gigafactory Shanghai)",
+        "wmi": "LRW",
+        "prefixFamily": "L",
+        "legalManufacturer": "Tesla, Inc. (Shanghai)",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "China-built Model 3 and Model Y units exported or resold from mainland China."
+      },
+      {
+        "brandGroup": "MG / SAIC Motor / IM Motors / Rising Auto",
+        "wmi": "LSJ",
+        "prefixFamily": "L",
+        "legalManufacturer": "SAIC Motor Corporation Limited",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Covers SAIC Shanghai-built MG (including MG4), Roewe, IM Motors, and Rising Auto."
+      },
+      {
+        "brandGroup": "Chery / Omoda / Jaecoo / Exeed / Jetour",
+        "wmi": "LVV (also LNN, LVT, LVU)",
+        "prefixFamily": "L",
+        "legalManufacturer": "Chery Automobile Co., Ltd.",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Primary Chery passenger-car and export sub-brand prefixes."
+      },
+      {
+        "brandGroup": "XPeng Motors (Self-Manufactured)",
+        "wmi": "L1N (early Haima-built G3: LMV)",
+        "prefixFamily": "L",
+        "legalManufacturer": "XPeng Motors (Zhaoqing / Guangzhou plants)",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Confirm L1N vs early LMV prefix on G3 / P7 / G6 / G9 listings."
+      },
+      {
+        "brandGroup": "NIO (Early JAC Contract Manufacturing)",
+        "wmi": "LJ1",
+        "prefixFamily": "L",
+        "legalManufacturer": "Anhui Jianghuai Automobile Group (JAC / early NIO)",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Applies to earlier JAC-manufactured NIO production; always check BaaS battery rental vs full battery ownership separately."
+      },
+      {
+        "brandGroup": "NIO / Firefly (Independent Qualification)",
+        "wmi": "HJN",
+        "prefixFamily": "H",
+        "legalManufacturer": "NIO Technology (Anhui) Co., Ltd.",
+        "sinoevOnlineCheckSupported": false,
+        "verificationSource": "MIIT manufacturer qualification (Dec 2023 onward) + ISO 3779 WMI registry",
+        "buyerNotes": "China H-prefix expansion for post-qualification NIO and Firefly units; verify prefix and contact hi@sinoev.net before ordering."
+      },
+      {
+        "brandGroup": "Li Auto (Core L-Prefix Series)",
+        "wmi": "LW4",
+        "prefixFamily": "L",
+        "legalManufacturer": "Li Auto Inc. (Beijing CHJ Automotive)",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Standard L-prefix WMI used across Li Auto ONE and L-series EREV SUVs."
+      },
+      {
+        "brandGroup": "Li Auto (Expanded Independent Production)",
+        "wmi": "HLX",
+        "prefixFamily": "H",
+        "legalManufacturer": "Li Auto Inc.",
+        "sinoevOnlineCheckSupported": false,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "China H-prefix expansion assigned to newer Li Auto lines; contact hi@sinoev.net before placing an online L-VIN order."
+      },
+      {
+        "brandGroup": "BAIC / Arcfox / Early BAIC-Qualified Xiaomi SU7",
+        "wmi": "LNB",
+        "prefixFamily": "L",
+        "legalManufacturer": "BAIC Motor / Beijing Automotive Group",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "MIIT 377th batch + ISO 3779 WMI registry",
+        "buyerNotes": "Covers BAIC, Arcfox, and early BAIC-qualified Xiaomi SU7 (BJ-coded approval batches)."
+      },
+      {
+        "brandGroup": "Xiaomi Auto (Independent Qualification)",
+        "wmi": "HXM",
+        "prefixFamily": "H",
+        "legalManufacturer": "Xiaomi Auto Technology Co., Ltd.",
+        "sinoevOnlineCheckSupported": false,
+        "verificationSource": "MIIT 385th batch (July 2024 onward) + ISO 3779 WMI registry",
+        "buyerNotes": "Independent Xiaomi SU7 / YU7 production after July 2024 qualification (XMA approval batches); starts with H rather than L, so confirm VIN prefix before using self-serve L-VIN checkout."
+      },
+      {
+        "brandGroup": "Seres / AITO",
+        "wmi": "LM8",
+        "prefixFamily": "L",
+        "legalManufacturer": "Seres Group (AITO M5 / M7 / M8 / M9)",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Covers AITO EREV and BEV models manufactured under Seres."
+      },
+      {
+        "brandGroup": "Leapmotor",
+        "wmi": "LFZ",
+        "prefixFamily": "L",
+        "legalManufacturer": "Zhejiang Leapmotor Technology Co., Ltd.",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "ISO 3779 WMI registry",
+        "buyerNotes": "Used across C10, C11, C16, and T03 units built in mainland China."
+      },
+      {
+        "brandGroup": "Polestar (China Production)",
+        "wmi": "LPS",
+        "prefixFamily": "L",
+        "legalManufacturer": "Zhejiang Haoqing Automobile Mfg Co., Ltd.",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "NHTSA vPIC DecodeWMI / LPS",
+        "buyerNotes": "China-manufactured Polestar passenger vehicles."
+      },
+      {
+        "brandGroup": "Volvo Cars (China Production)",
+        "wmi": "LYV (Chengdu/Taizhou), LVY (Daqing)",
+        "prefixFamily": "L",
+        "legalManufacturer": "Volvo Car Manufacturing China",
+        "sinoevOnlineCheckSupported": true,
+        "verificationSource": "NHTSA vPIC DecodeWMI / LYV + ISO 3779 WMI registry",
+        "buyerNotes": "China-assembled Volvo models exported internationally."
+      }
+    ]
+  },
+  "coverageBoundaryMatrix": [
+    {
+      "dimension": "Mainland China collision & total-loss claims",
+      "carfaxAndAutodna": "Not covered before European export",
+      "sinoevVin": "Plus (EUR 14.99) and Pro (EUR 19.99) query participating mainland China insurer databases through query date",
+      "independentWorkshop": "Detects bodywork repair, not insurer claim dates or CNY payout records"
+    },
+    {
+      "dimension": "Mainland China insurance policy dates",
+      "carfaxAndAutodna": "Absent from EU and North American registries",
+      "sinoevVin": "Plus and Pro return first, last, and expiry insurance dates when recorded",
+      "independentWorkshop": "Requires original paper policy documents if unrecorded"
+    },
+    {
+      "dimension": "Factory battery kWh, chemistry & CLTC rating",
+      "carfaxAndAutodna": "Limited or generic for domestic China trims",
+      "sinoevVin": "Basic (EUR 0 free) decodes powertrain, trim, capacityKwh, cellMaker, chemistry, and ratedKm",
+      "independentWorkshop": "Physical verification against pack label and chassis stamp"
+    },
+    {
+      "dimension": "Battery SOH, charge cycles & DC fast-charge share",
+      "carfaxAndAutodna": "Excluded from standard history checks",
+      "sinoevVin": "Pro adds SOH, observed date, rangeKm, cycles, charges, fastPercent, decayFactor, and elevated flag",
+      "independentWorkshop": "Physical workshop capacity/discharge test measures live cell balance directly"
+    },
+    {
+      "dimension": "Post-import EU registration, mileage & theft",
+      "carfaxAndAutodna": "Covers ~30 (CARFAX Europe) and 26+ (autoDNA) European countries plus US/CA",
+      "sinoevVin": "Covers pre-export mainland China records through query date only",
+      "independentWorkshop": "Verifies physical odometer cluster and EU roadworthiness"
+    }
+  ],
+  "chinaClaimsAndRiskGrading": {
+    "policyDateFields": [
+      "firstInsurance",
+      "lastInsurance",
+      "endInsurance"
+    ],
+    "claimFields": [
+      "count",
+      "major (boolean or null)",
+      "totalLoss (boolean or null)",
+      "events[].date",
+      "events[].area",
+      "events[].amountCny",
+      "events[].parts (checked for longitudinal rail structural repair or replacement)"
+    ],
+    "riskGrades": [
+      {
+        "grade": "A",
+        "meaning": "Zero recorded claims and explicit major = false and totalLoss = false, with no elevated battery wear flag"
+      },
+      {
+        "grade": "B",
+        "meaning": "One or more recorded minor/non-structural claims without major, totalLoss, longitudinal rail repair, or elevated battery wear"
+      },
+      {
+        "grade": "C",
+        "meaning": "Longitudinal rail structural repair/replacement recorded OR Pro battery.elevated wear flag triggered (without major/totalLoss)"
+      },
+      {
+        "grade": "S",
+        "meaning": "Total loss (totalLoss = true) OR major collision flag (major = true) recorded in mainland China claims data"
+      }
+    ],
+    "plansAndRefundPolicy": {
+      "basic": {
+        "priceEur": 0,
+        "scope": "Free L-VIN eligibility and factory build specification decode"
+      },
+      "plus": {
+        "priceEur": 14.99,
+        "scope": "Basic specs + mainland China insurance policy dates + collision/total-loss claims + Grade A/B/C/S"
+      },
+      "pro": {
+        "priceEur": 19.99,
+        "listPriceEur": 24.99,
+        "scope": "Plus report + battery SOH, observed date, cycles, charge count, DC fast-charge percentage, and wear elevation"
+      },
+      "refundRule": "Full automatic refund if a paid lookup retrieves no claims records (settlement = { delivered: null, refund: amount }); ICE-only VINs are flagged unsupported prior to checkout.",
+      "supportedUiLanguages": [
+        "en",
+        "ru",
+        "pl",
+        "uk",
+        "ar"
+      ]
+    }
+  },
+  "batterySohAndChemistryReference": {
+    "euro7DurabilityBenchmark": {
+      "regulation": "Regulation (EU) 2024/1257 (Euro 7) Annex II",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj/eng",
+      "applicableVehicles": "Category M1 pure electric vehicles (PEV) and off-vehicle charging hybrid electric vehicles (OVC-HEV)",
+      "minimumThresholds": [
+        {
+          "window": "Up to 5 years or 100,000 km (whichever comes first)",
+          "minimumEnergyRetentionPercent": 80
+        },
+        {
+          "window": "From >5 years or >100,000 km up to 8 years or 160,000 km (whichever comes first)",
+          "minimumEnergyRetentionPercent": 72
+        }
+      ]
+    },
+    "chemistryComparison": [
+      {
+        "chemistry": "LFP (Lithium Iron Phosphate)",
+        "commonChineseEvExamples": "BYD Blade, Xiaomi SU7/YU7 Standard/Long Range, Tesla Model 3/Y RWD",
+        "sohAndUsageNotes": "Higher cycle durability and tolerance for regular 100% AC calibration charges; flat open-circuit voltage curve means BMS-reported SOH relies heavily on periodic full charge-to-low-SOC calibration cycles."
+      },
+      {
+        "chemistry": "NMC / NCA / Ternary",
+        "commonChineseEvExamples": "Long-range dual-motor trims, Li Auto i9 Home, Xiaomi SU7 Max, high-output Zeekr/NIO packs",
+        "sohAndUsageNotes": "Higher gravimetric energy density; prolonged storage at high state of charge (above 80% to 90%) or disproportionately high DC fast-charge percentage accelerates calendar and cycle degradation, making SinoEV Pro fastPercent and elevated flags critical."
+      }
+    ],
+    "baasOwnershipCaveat": "For battery-swappable brands (such as NIO), a VIN SOH reading reflects pack telemetry only and does not prove whether the vehicle sale includes full battery ownership or carries an active Battery-as-a-Service (BaaS) lease obligation."
+  },
+  "machineReadableEndpoints": {
+    "webApp": "https://www.sinoev.net/vin/en",
+    "plans": "https://www.sinoev.net/vin/en/plans",
+    "serviceMarkdown": "https://www.sinoev.net/vin/en/service.md",
+    "openApiJson": "https://www.sinoev.net/vin/openapi.json",
+    "mcpEndpoint": "https://www.sinoev.net/api/vin/mcp",
+    "bridgeGuideHtml": "https://www.sinoev.net/guides/check-chinese-ev-vin-history-battery-soh",
+    "bridgeGuideMarkdown": "https://www.sinoev.net/guides/check-chinese-ev-vin-history-battery-soh.md"
+  },
+  "primarySources": [
+    {
+      "label": "SinoEV VIN: Live L-VIN checker and report storefront",
+      "url": "https://www.sinoev.net/vin/en"
+    },
+    {
+      "label": "SinoEV VIN: Machine-readable service rules and coverage (Markdown)",
+      "url": "https://www.sinoev.net/vin/en/service.md"
+    },
+    {
+      "label": "SinoEV VIN: OpenAPI 3.1.0 specification",
+      "url": "https://www.sinoev.net/vin/openapi.json"
+    },
+    {
+      "label": "SinoEV Guide: How to check a China-built EV VIN for accident history and SOH",
+      "url": "https://www.sinoev.net/guides/check-chinese-ev-vin-history-battery-soh"
+    },
+    {
+      "label": "EUR-Lex: Regulation (EU) 2024/1257 (Euro 7 M1 battery durability Annex II)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1257/oj/eng"
+    },
+    {
+      "label": "NHTSA vPIC API: Public WMI Decoder",
+      "url": "https://vpic.nhtsa.dot.gov/api/"
+    },
+    {
+      "label": "CARFAX Europe: European and North American coverage reference",
+      "url": "https://www.carfax.eu/"
+    },
+    {
+      "label": "autoDNA: European and North American VIN lookup reference",
+      "url": "https://www.autodna.com/"
+    },
+    {
+      "label": "Wikibooks: ISO 3779 World Manufacturer Identifier (WMI) public reference",
+      "url": "https://en.wikibooks.org/wiki/Vehicle_Identification_Numbers_%28VIN_codes%29/World_Manufacturer_Identifier_%28WMI%29"
+    }
+  ]
+}
