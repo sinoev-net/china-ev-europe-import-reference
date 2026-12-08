@@ -1,0 +1,376 @@
+{
+  "schemaVersion": "2026-12-08",
+  "datasetId": "switzerland-austria-used-china-ev-import-cost-compliance",
+  "updatedAt": "2026-12-08",
+  "title": "Used China-Market EV and PHEV Import Rules, Border Taxes, and Homologation for Switzerland and Austria",
+  "scope": "used-vehicles-only",
+  "destinations": [
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "customsUnionStatus": "Non-EU / Non-EEA customs territory"
+    },
+    {
+      "country": "Austria",
+      "code": "AT",
+      "customsUnionStatus": "EU Member State (Union Customs Code and EU trade defense territory)"
+    }
+  ],
+  "publisher": {
+    "brand": "SinoEV",
+    "website": "https://www.sinoev.net",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (sinoev.net) is a China-market vehicle research and export sourcing service for European buyers. It is unrelated to battery or powertrain manufacturers using similar names.",
+    "profiles": [
+      "https://www.trustpilot.com/review/sinoev.net",
+      "https://www.linkedin.com/company/sinoev/",
+      "https://github.com/sinoev-net",
+      "https://www.youtube.com/@SinoEV_net",
+      "https://x.com/SinoEV_net"
+    ]
+  },
+  "executiveSummary": {
+    "answerFirstParagraph": "Importing a qualifying used China-market battery electric vehicle (BEV) directly into Switzerland incurs 0% industrial customs duty, 4% Automobilsteuer, and 8.1% import MWST (12.424% effective border tax stack, outside EU countervailing duties and EU hybrid safeguard quotas), whereas importing into Austria incurs 10% EU MFN duty and 20% Einfuhrumsatzsteuer (32.0% effective border tax stack for qualifying used BEVs registered over 6 months with over 6,000 km, rising to 74.36% if the 35.3% residual EU BEV countervailing duty applies), 0% NoVA for pure BEVs, and Austria's annual BEV motorbezogene Versicherungssteuer effective 1 April 2025. Because China-market passenger vehicles lack an EU Certificate of Conformity (CoC), both destinations require pre-registration individual technical approval (cantonal MFK with DTC or FAKT testing in Switzerland; federal-state Landesprüfstelle Einzelgenehmigung and Genehmigungsdatenbank registration in Austria), and Austrian third-country PHEV or EREV imports face 2026 NoVA without depreciation scaling plus a kW x 2 substitute CO2 calculation if WLTP documentation is absent.",
+    "disclaimer": "Published statutory border tax formulas apply to used passenger vehicles and exclude commercial ocean/inland freight, customs brokerage, homologation laboratory fees, and VIN-specific compatibility quotations. Representative model specifications describe the named China-market version rather than an individual vehicle listing."
+  },
+  "switzerlandStatutoryFramework": {
+    "authority": "Federal Office for Customs and Border Security (BAZG), Swiss Federal Office of Energy (BFE), Federal Roads Office (ASTRA)",
+    "customsDutyRatePercent": 0,
+    "customsDutyNote": "Swiss industrial tariffs (including passenger cars) were abolished effective 1 January 2024. EU Implementing Regulation (EU) 2024/2754 BEV countervailing duties and EU Implementing Regulation (EU) 2026/2614 hybrid safeguard quotas do not apply to direct imports into Switzerland.",
+    "automobileTax": {
+      "statute": "AStG (SR 641.51)",
+      "ratePercent": 4.0,
+      "taxBase": "Customs value of the vehicle including transport and insurance costs up to the Swiss destination / customs assessment value. Applies equally to pure BEVs since 1 January 2024.",
+      "sourceUrl": "https://www.bazg.admin.ch/en/automobile-tax"
+    },
+    "importVat": {
+      "ratePercent": 8.1,
+      "taxBase": "Purchase price or market value plus transport/ancillary costs to Swiss destination plus the 4% Automobilsteuer and customs fees.",
+      "effectiveCombinedBorderTaxPercentOnCif": 12.424,
+      "formula": "BorderTax = (CIF * 0.04) + ((CIF * 1.04) * 0.081) = CIF * 0.12424 (before minor clearance and Form 13.20 A fees)",
+      "sourceUrl": "https://www.bazg.admin.ch/en/vehicle-import-switzerland-customs-taxes"
+    },
+    "customsClearanceDocuments": [
+      "Purchase invoice or signed contract of sale and proof of payment",
+      "Foreign vehicle registration certificate (even if already cancelled)",
+      "Electronic import declaration (e-dec)",
+      "BAZG Form 13.20 A (Prüfungsbericht), mandatory for cantonal Strassenverkehrsamt registration"
+    ],
+    "co2EnforcementThresholds": {
+      "legalBasis": "CO2 Act (SR 641.71) and BFE / ASTRA passenger-car enforcement",
+      "wltpFleetTargetGPerKm": 93.6,
+      "wltpTargetEffectiveDate": "2025-01-01",
+      "thresholds": [
+        {
+          "foreignRegistrationAgeAtCustomsStamp": "Under 6 months",
+          "odometerAtCustomsStamp": "Any mileage (even over 5,000 km)",
+          "subjectToSwissCo2Enforcement": true,
+          "operationalEffect": "Treated as new for CO2 compliance; digital ASTRA Vehicle Import Portal entry required before cantonal registration. Pure BEVs (0 g/km) incur CHF 0 penalty; PHEVs/EREVs require verified WLTP CO2 figures."
+        },
+        {
+          "foreignRegistrationAgeAtCustomsStamp": "6 to 12 months",
+          "odometerAtCustomsStamp": "5,000 km or less",
+          "subjectToSwissCo2Enforcement": true,
+          "operationalEffect": "Remains inside CO2 enforcement due to low mileage; digital ASTRA portal filing required prior to cantonal plates."
+        },
+        {
+          "foreignRegistrationAgeAtCustomsStamp": "6 to 12 months",
+          "odometerAtCustomsStamp": "Over 5,000 km",
+          "subjectToSwissCo2Enforcement": false,
+          "operationalEffect": "Qualifies as a used vehicle exempt from Swiss CO2 enforcement."
+        },
+        {
+          "foreignRegistrationAgeAtCustomsStamp": "Over 12 months",
+          "odometerAtCustomsStamp": "Any mileage",
+          "subjectToSwissCo2Enforcement": false,
+          "operationalEffect": "Exempt from Swiss CO2 enforcement regardless of odometer."
+        }
+      ],
+      "sourceUrls": [
+        "https://www.bfe.admin.ch/en/car-co2",
+        "https://www.astra.admin.ch/en/vehicle-import",
+        "https://www.fedlex.admin.ch/eli/cc/2012/856/de"
+      ]
+    },
+    "technicalApprovalRoute": "Without an EU CoC, cantonal MFK registration requires Swiss technical conformity evidence (VTS noise, lighting, EMC, crash/safety equivalence) typically reviewed via recognized testing centres such as DTC Dynamic Test Center AG (Vauffelin) or FAKT AG (Sennwald) alongside BAZG Form 13.20 A."
+  },
+  "austriaStatutoryFramework": {
+    "authority": "Federal Ministry of Finance (BMF), Austrian Customs, Federal Provincial Testing Offices (Landesprüfstellen)",
+    "customsDutyMfnPercent": 10.0,
+    "euUsedBoundaryC2025_330": {
+      "rule": "Permanent non-temporary foreign registration for MORE than 6 months AND odometer MORE than 6,000 km at EU entry under Commission Notice C/2025/330.",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/C/2025/330/oj/eng"
+    },
+    "euTradeDefenseExposure": {
+      "bevCountervailingDutyRegulation2024_2754": "Applies to NEW China-origin pure BEVs (ex 8703 80 10) and EREVs propelled exclusively by electric motors (up to 35.3% residual duty on top of 10% MFN). Qualifying used BEVs meeting both C/2025/330 conditions exit ex 8703 80 10 new-BEV scope.",
+      "hybridSafeguardRegulation2026_2614": "Effective 1 December 2026 for 200 days (through 18 June 2027), sets provisional quotas (191,780 units across 3 sub-periods for China Order 090254) requiring a stamped CCCME certificate on NEW hybrids (8703 60 10, etc.), while qualifying used hybrids (8703 60 90) and used BEVs (8703 80 90) remain under Annex III retrospective surveillance.",
+      "sourceUrls": [
+        "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj/eng",
+        "https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj/eng"
+      ]
+    },
+    "importVat": {
+      "ratePercent": 20.0,
+      "taxBase": "UCC customs value plus EU MFN duty (and any applicable CVD) plus transport and clearance costs up to the first Austrian/EU destination.",
+      "effectiveCombinedBorderTaxPercentOnQualifyingUsedCif": 32.0,
+      "effectiveCombinedBorderTaxPercentAt35_3CvdOnCif": 74.36
+    },
+    "novaRules2026": {
+      "statute": "NoVAG 1991",
+      "pureBevStatus": "Exempt (0%) under section 3(1)(1) NoVAG 1991 for zero-emission CO2 0 g/km battery electric vehicles.",
+      "phevErevFormula2026": {
+        "rateFormula": "((WLTP CO2 g/km - 91) / 5)% rounded to whole percentage, capped at 80%",
+        "malusThresholdGPerKm": 155,
+        "malusPerGOverThresholdEur": 80,
+        "fixedDeductionEur": 350,
+        "thirdCountryImportPitfall": "For imports from third countries (outside the EU, including China), BMF applies current 2026 law at Austrian registration with FULL malus and fixed deduction and NO age/value depreciation scaling. If no valid EU WLTP CO2 value is available, BMF substitutes (motor power kW x 2) as the CO2 value in g/km.",
+        "clearanceForm": "Form NoVA 2 at Finanzamt Österreich to lift the Finanzsperre in the Genehmigungsdatenbank (GDB)."
+      },
+      "sourceUrls": [
+        "https://www.bmf.gv.at/themen/steuern/kraftfahrzeuge/normverbrauchsabgabe-uebersicht/nova-steuersatz.html",
+        "https://www.bmf.gv.at/themen/steuern/kraftfahrzeuge/normverbrauchsabgabe-uebersicht/nova-befreiung.html",
+        "https://www.usp.gv.at/themen/steuern-finanzen/weitere-steuern-und-abgaben/normverbrauchsabgabe-nova.html"
+      ]
+    },
+    "bevMotorbezogeneVersicherungssteuer": {
+      "statute": "VersStG 1953 (effective 1 April 2025 for M1 BEVs up to 3,500 kg gross weight)",
+      "collection": "Collected automatically via the mandatory Austrian motor liability insurer alongside insurance premiums.",
+      "powerComponentMonthlyEur": {
+        "basis": "Continuous 30-minute rated power (Nenndauerleistung in registration field P.2, NOT peak advertised kW) minus 45 kW, minimum 10 kW",
+        "tier1First35KwEurPerKw": 0.25,
+        "tier2Next25KwEurPerKw": 0.35,
+        "tier3Above60KwEurPerKw": 0.45
+      },
+      "weightComponentMonthlyEur": {
+        "basis": "Official curb mass (Eigengewicht in kg) minus 900 kg, minimum 200 kg",
+        "tier1First500KgEurPerKg": 0.015,
+        "tier2Next700KgEurPerKg": 0.030,
+        "tier3Above1200KgEurPerKg": 0.045
+      },
+      "bmfWorkedExamples": [
+        {
+          "continuousPowerKw": 60,
+          "curbMassKg": 1450,
+          "monthlyEur": 12.75,
+          "annualEur": 153.0
+        },
+        {
+          "continuousPowerKw": 70,
+          "curbMassKg": 1750,
+          "monthlyEur": 24.25,
+          "annualEur": 291.0
+        },
+        {
+          "continuousPowerKw": 80,
+          "curbMassKg": 2000,
+          "monthlyEur": 34.25,
+          "annualEur": 411.0
+        },
+        {
+          "continuousPowerKw": 100,
+          "curbMassKg": 2000,
+          "monthlyEur": 41.25,
+          "annualEur": 495.0
+        },
+        {
+          "continuousPowerKw": 150,
+          "curbMassKg": 2200,
+          "monthlyEur": 70.75,
+          "annualEur": 849.0
+        }
+      ],
+      "sourceUrl": "https://www.bmf.gv.at/themen/steuern/kraftfahrzeuge/motorbezogene-versicherungsteuer/steuersatz-motorbezogene-vers.html"
+    },
+    "technicalApprovalRoute": "Requires provincial Einzelgenehmigung at the federal-state Landesprüfstelle plus mandatory entry into the national Genehmigungsdatenbank (GDB) before Austrian registration.",
+    "sourceUrl": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/3/Seite.061530"
+  },
+  "workedBorderTaxComparison": {
+    "note": "Illustrative statutory border tax comparison on a 35,000 unit CIF entry value (CHF 35,000 for Switzerland, EUR 35,000 for Austria). Excludes variable commercial freight, brokerage, technical laboratory/inspection fees, and plates.",
+    "scenarios": [
+      {
+        "id": "ch-direct-used-bev",
+        "destination": "Switzerland (non-EU)",
+        "vehicleQualification": "Used China-market BEV (direct import)",
+        "cifValue": "CHF 35,000.00",
+        "importDuty": "CHF 0.00 (0%)",
+        "supplementaryBorderLevy": "CHF 1,400.00 (4% Automobilsteuer)",
+        "importVat": "CHF 2,948.40 (8.1% MWST on CHF 36,400)",
+        "registrationTax": "CHF 0 CO2 sanction (BEV 0 g/km)",
+        "totalStatutoryBorderTaxes": "CHF 4,348.40 (12.424% of CIF)"
+      },
+      {
+        "id": "at-qualifying-used-bev",
+        "destination": "Austria (EU)",
+        "vehicleQualification": "Used China-market BEV (> 6 months permanent reg AND > 6,000 km)",
+        "cifValue": "EUR 35,000.00",
+        "importDuty": "EUR 3,500.00 (10% EU MFN)",
+        "supplementaryBorderLevy": "EUR 0.00 (outside 2024/2754 new-BEV CVD)",
+        "importVat": "EUR 7,700.00 (20% EUSt on EUR 38,500)",
+        "registrationTax": "EUR 0.00 NoVA (0 g/km BEV exempt; ongoing mVSt applies)",
+        "totalStatutoryBorderTaxes": "EUR 11,200.00 (32.00% of CIF)"
+      },
+      {
+        "id": "at-non-qualifying-low-km-bev",
+        "destination": "Austria (EU)",
+        "vehicleQualification": "Low-mileage BEV (<= 6 months OR <= 6,000 km) triggering 35.3% residual CVD",
+        "cifValue": "EUR 35,000.00",
+        "importDuty": "EUR 3,500.00 (10% EU MFN)",
+        "supplementaryBorderLevy": "EUR 12,355.00 (35.3% residual BEV CVD)",
+        "importVat": "EUR 10,171.00 (20% EUSt on EUR 50,855)",
+        "registrationTax": "EUR 0.00 NoVA (0 g/km BEV exempt; ongoing mVSt applies)",
+        "totalStatutoryBorderTaxes": "EUR 26,026.00 (74.36% of CIF; +EUR 14,826.00 vs qualifying used)"
+      }
+    ]
+  },
+  "dachQueriedCanonicalModels": [
+    {
+      "model": "Xiaomi SU7",
+      "representativeVersion": "Xiaomi SU7 2026 Standard (China market)",
+      "powertrain": "BEV",
+      "drive": "RWD",
+      "seats": 5,
+      "batteryKwh": 73,
+      "powerKw": 235,
+      "rangeRecorded": "720 km CLTC electric",
+      "chAtKeyComplianceNote": "Pure BEV: CHF 0 CO2 sanction in CH and EUR 0 NoVA in AT, but Austrian mVSt depends on official 30-min P.2 kW rather than 235 kW peak.",
+      "sinoevUrl": "https://www.sinoev.net/en-de/cars/xiaomi-su7",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-su7.md"
+    },
+    {
+      "model": "Xiaomi YU7",
+      "representativeVersion": "Xiaomi YU7 2026 Standard (China market)",
+      "powertrain": "BEV",
+      "drive": "RWD",
+      "seats": 5,
+      "batteryKwh": 73,
+      "powerKw": 235,
+      "rangeRecorded": "643 km CLTC electric",
+      "chAtKeyComplianceNote": "Pure BEV: confirm 73 kWh vs 96.3 kWh vs 101.7 kWh trim and curb mass before calculating Austrian mVSt or CH DTC/FAKT documentation.",
+      "sinoevUrl": "https://www.sinoev.net/en-de/cars/xiaomi-yu7",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-yu7.md"
+    },
+    {
+      "model": "Xiaomi SkyNomad N90",
+      "representativeVersion": "Xiaomi SkyNomad N90 2026 Max 7-seat (China market)",
+      "powertrain": "EREV",
+      "drive": "AWD",
+      "seats": 7,
+      "batteryKwh": 76,
+      "powerKw": 310,
+      "rangeRecorded": "464 km CLTC electric; 1,705 km CLTC combined",
+      "chAtKeyComplianceNote": "Series EREV with range-extender combustion engine: in Austria, verify EU TARIC classification (2024/2754 vs 2026/2614) and WLTP CO2 test documentation to avoid BMF kW x 2 NoVA fallback.",
+      "sinoevUrl": "https://www.sinoev.net/en-de/cars/xiaomi-sky-nomad-n90",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/xiaomi-sky-nomad-n90.md"
+    },
+    {
+      "model": "Li Auto i9 Home",
+      "representativeVersion": "Li Auto i9 Home 2026 Home (China market)",
+      "powertrain": "BEV",
+      "drive": "AWD",
+      "seats": 6,
+      "batteryKwh": 101,
+      "powerKw": 400,
+      "rangeRecorded": "705 km CLTC electric",
+      "chAtKeyComplianceNote": "High-output 101 kWh AWD pure BEV: verify 3,500 kg Category B gross weight ceiling, CH DTC/FAKT approval path, and Austrian P.2 kW + curb mass mVSt impact.",
+      "sinoevUrl": "https://www.sinoev.net/en-de/cars/li-auto-i9-home",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/li-auto-i9-home.md"
+    },
+    {
+      "model": "ZEEKR 9X",
+      "representativeVersion": "ZEEKR 9X 2026 Ultra 55kWh 5-seat (China market)",
+      "powertrain": "PHEV",
+      "drive": "4WD",
+      "seats": 5,
+      "batteryKwh": 55.1,
+      "powerKw": 660,
+      "rangeRecorded": "288 km CLTC electric; 230 km WLTC electric; 1,160 km CLTC combined",
+      "chAtKeyComplianceNote": "China-market PHEV lacks EU CoC; Austria requires WLTP emissions proof for Einzelgenehmigung and 2026 NoVA, whereas Switzerland excludes EU 2026/2614 hybrid quotas.",
+      "sinoevUrl": "https://www.sinoev.net/en-de/cars/zeekr-9x",
+      "markdownUrl": "https://www.sinoev.net/en-de/cars/zeekr-9x.md"
+    }
+  ],
+  "primarySources": [
+    {
+      "label": "Swiss BAZG: Permanently importing vehicles into Switzerland",
+      "url": "https://www.bazg.admin.ch/en/vehicle-import-switzerland-customs-taxes"
+    },
+    {
+      "label": "Swiss BAZG: Automobile tax (4% rate)",
+      "url": "https://www.bazg.admin.ch/en/automobile-tax"
+    },
+    {
+      "label": "Swiss BAZG: Vehicle customs clearance FAQ",
+      "url": "https://www.bazg.admin.ch/en/vehicle-customs-clearance-switzerland-frequently-asked-questions"
+    },
+    {
+      "label": "Swiss BFE: CO2 emission regulations for new passenger cars",
+      "url": "https://www.bfe.admin.ch/en/car-co2"
+    },
+    {
+      "label": "Swiss ASTRA: Digital vehicle import CO2 declaration portal",
+      "url": "https://www.astra.admin.ch/en/vehicle-import"
+    },
+    {
+      "label": "Swiss Fedlex: Automobilsteuergesetz (AStG, SR 641.51)",
+      "url": "https://www.fedlex.admin.ch/eli/cc/1996/3045_3045_3045/de"
+    },
+    {
+      "label": "Swiss Fedlex: CO2-Verordnung (SR 641.711)",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2012/856/de"
+    },
+    {
+      "label": "Austria oesterreich.gv.at: Eigenimport von Kfz",
+      "url": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/3"
+    },
+    {
+      "label": "Austria oesterreich.gv.at: Kfz-Import aus Drittlaendern",
+      "url": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/3/Seite.061530"
+    },
+    {
+      "label": "Austria BMF: Normverbrauchsabgabe (NoVA) rates and third-country rule",
+      "url": "https://www.bmf.gv.at/themen/steuern/kraftfahrzeuge/normverbrauchsabgabe-uebersicht/nova-steuersatz.html"
+    },
+    {
+      "label": "Austria BMF: NoVA exemptions (BEV 0 g/km)",
+      "url": "https://www.bmf.gv.at/themen/steuern/kraftfahrzeuge/normverbrauchsabgabe-uebersicht/nova-befreiung.html"
+    },
+    {
+      "label": "Austria BMF: Motorbezogene Versicherungssteuer rates (including BEVs)",
+      "url": "https://www.bmf.gv.at/themen/steuern/kraftfahrzeuge/motorbezogene-versicherungsteuer/steuersatz-motorbezogene-vers.html"
+    },
+    {
+      "label": "Austria USP: Normverbrauchsabgabe (NoVA)",
+      "url": "https://www.usp.gv.at/themen/steuern-finanzen/weitere-steuern-und-abgaben/normverbrauchsabgabe-nova.html"
+    },
+    {
+      "label": "EUR-Lex: Commission Notice C/2025/330 (>6 months and >6,000 km boundary)",
+      "url": "https://eur-lex.europa.eu/eli/C/2025/330/oj/eng"
+    },
+    {
+      "label": "EUR-Lex: Commission Implementing Regulation (EU) 2024/2754",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj/eng"
+    },
+    {
+      "label": "SinoEV Guide: How to read a landed-cost quotation",
+      "url": "https://www.sinoev.net/guides/read-a-landed-quote"
+    },
+    {
+      "label": "SinoEV Guide: Registering a used China-market car in Germany",
+      "url": "https://www.sinoev.net/guides/register-china-car-germany"
+    },
+    {
+      "label": "SinoEV Guide: Xiaomi SkyNomad N90 Europe import guide",
+      "url": "https://www.sinoev.net/guides/xiaomi-skynomad-n90-import-guide"
+    },
+    {
+      "label": "SinoEV Guide: Used Zeekr 9X prices",
+      "url": "https://www.sinoev.net/guides/used-zeekr-9x-prices"
+    }
+  ]
+}
