@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "2026-12-10",
+  "datasetId": "byd-export-ev-wmi-battery-reference",
+  "updatedAt": "2026-12-10",
+  "title": "BYD Export EV & DM-i PHEV WMI Split (LGX vs LC0), ISO 3779 Model Year Codes, and Factory Battery Pack Reference",
+  "scope": "pre-export-byd-vin-and-battery-verification",
+  "targetBuyerRegions": [
+    "Europe (EU, UK, Ukraine)",
+    "Middle East (UAE, Jordan)",
+    "East Africa (Ethiopia)",
+    "Central Asia (Uzbekistan, Kazakhstan)"
+  ],
+  "publisher": {
+    "brand": "SinoEV",
+    "serviceName": "SinoEV VIN",
+    "website": "https://www.sinoev.net/vin/en",
+    "bydBrandReference": "https://www.sinoev.net/vin/en/brands/byd",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "vinSupportEmail": "support@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (sinoev.net) is a China-market vehicle research, export sourcing, and pre-export China VIN verification service. It is unrelated to battery or powertrain manufacturers using similar names."
+  },
+  "executiveSummary": {
+    "answerFirst": "China-built BYD passenger EVs and DM-i plug-in hybrids use 17-character ISO 3779 L-VINs starting primarily with LGX (BYD Auto Co., Ltd.) or LC0 (BYD Auto Industry Company Limited). Both prefixes support instant online factory battery decoding via SinoEV VIN Basic (EUR 0), mainland China collision and total-loss claims via Plus (EUR 14.99), and recorded cloud battery SOH, cycles, and DC fast-charge share via Pro (EUR 19.99, with a full cash refund to the original payment method if mainland China claims history cannot be retrieved). Because BYD ships multiple Blade LFP battery capacities across China-domestic CLTC and official export WLTP trims on the Yuan PLUS / Atto 3 (49.92, 60.48, and 68.547 kWh), Dolphin (32.256, 44.9/44.928, 45.12, and 60.48 kWh), Sealion 05 EV (50.05 and 60.93 kWh), Tang L (100.5 kWh EV vs 35.62 kWh DM PHEV), and Song PLUS / Seal U (71.7/71.8 and 87.04 kWh EV vs 12.9, 18.3, and 26.6 kWh DM-i), buyers in Europe, UAE, Jordan, Ethiopia, and Central Asia must verify the exact chassis WMI, position 10 model year, and factory kWh before wiring any deposit.",
+    "zeroFabricationNotice": "All sample strings in this dataset use masked asterisk placeholders (for example LGX******S*******) strictly as illustrative structural examples. Zero real or fabricated 17-character VINs and zero invented claim numbers are included."
+  },
+  "bydWmiSplit": [
+    {
+      "wmi": "LGX",
+      "prefixFamily": "L",
+      "legalManufacturer": "BYD Auto Co., Ltd.",
+      "nhtsaVpicVehicleType": "Passenger Car",
+      "sinoevOnlineCheckSupported": true,
+      "sinoevWmiPage": "https://www.sinoev.net/vin/en/wmi/lgx",
+      "illustrativeMaskedFormat": "LGX******S******* (Illustrative masked sample format only; not a real 17-character VIN)",
+      "typicalModels": [
+        "BYD Yuan PLUS / Atto 3",
+        "BYD Song PLUS EV / Song PLUS DM-i / Seal U",
+        "BYD Sealion 05 EV / Sealion 07",
+        "BYD Dolphin (primary passenger lines)",
+        "BYD Tang / Tang L",
+        "BYD Han / Qin PLUS / Seal",
+        "Fangchengbao Bao 5 / Ti7"
+      ],
+      "divisionScope": "Primary passenger-car WMI across BYD Dynasty, Ocean, and Fangchengbao EV and DM-i/DM-p PHEV models built in mainland China and exported globally."
+    },
+    {
+      "wmi": "LC0",
+      "prefixFamily": "L",
+      "legalManufacturer": "BYD Auto Industry Company Limited",
+      "nhtsaVpicVehicleType": "Bus (US vPIC registry) plus China MIIT passenger and commercial vehicle allocations",
+      "sinoevOnlineCheckSupported": true,
+      "sinoevWmiPage": "https://www.sinoev.net/vin/en/wmi/lc0",
+      "illustrativeMaskedFormat": "LC0******R******* (Illustrative masked sample format only; not a real 17-character VIN)",
+      "typicalModels": [
+        "BYD Denza D9 / N7 / N9",
+        "BYD Dolphin (selected plant/export batches)",
+        "BYD Yuan UP / Atto 2 (selected batches)",
+        "BYD e2 / e6 and commercial fleet or bus lines"
+      ],
+      "divisionScope": "Used on BYD commercial/bus lines, Denza passenger models, and selected BYD compact EV, hybrid, and regional fleet allocations. Screen LC0 listings carefully for prior taxi or fleet operation."
+    },
+    {
+      "wmi": "Non-BYD Confusion Check (LVV / LSV)",
+      "prefixFamily": "L",
+      "legalManufacturer": "Chery Automobile Co., Ltd. (LVV) and SAIC Volkswagen Automotive Co., Ltd. (LSV)",
+      "sinoevOnlineCheckSupported": true,
+      "illustrativeMaskedFormat": "N/A",
+      "typicalModels": [
+        "LVV: Chery / Omoda / Jaecoo / Exeed / iCAR",
+        "LSV: SAIC Volkswagen ID.4 X / ID.6 X / ID.3"
+      ],
+      "divisionScope": "Clarification: Some informal online blog posts misattribute LVV or LSV to BYD plants. Under ISO 3779 and China MIIT filings, LVV belongs to Chery and LSV belongs to SAIC Volkswagen; China-built BYD units use LGX or LC0."
+    }
+  ],
+  "iso3779ModelYearPosition10": {
+    "position": 10,
+    "cycleNote": "Under ISO 3779 (2010 to 2039 cycle), position 10 encodes the production model year and omits I, O, Q, U, Z, and 0. Position 10 indicates manufacturing model-year window only; it does not prove China first registration date or first compulsory insurance start date.",
+    "yearMap2020To2026": [
+      { "code": "L", "modelYear": 2020 },
+      { "code": "M", "modelYear": 2021 },
+      { "code": "N", "modelYear": 2022 },
+      { "code": "P", "modelYear": 2023 },
+      { "code": "R", "modelYear": 2024 },
+      { "code": "S", "modelYear": 2025 },
+      { "code": "T", "modelYear": 2026 }
+    ],
+    "buyerVerificationWarning": "Verify both position 10 in the 17-character VIN and the firstInsurance date in SinoEV Plus or Pro. Older China stock exported later can be advertised abroad as a newer model year, and EU customs Explanatory Note C/2025/330 requires permanent registration older than 6 months plus odometer above 6,000 km for used-car duty treatment."
+  },
+  "priorityExportModels": [
+    {
+      "modelGroup": "BYD Yuan PLUS / BYD Atto 3",
+      "chinaName": "BYD Yuan PLUS",
+      "exportNames": ["BYD Atto 3"],
+      "primaryWmi": ["LGX", "LC0 (selected fleet/regional allocations)"],
+      "chemistry": "LFP (BYD Blade Battery)",
+      "factoryBatteryRangeKwh": {
+        "minKwh": 49.92,
+        "maxKwh": 68.547
+      },
+      "variants": [
+        {
+          "generationAndMarket": "Gen 1 / Gen 2 FWD Standard Range (China & Export)",
+          "powertrain": "BEV (FWD)",
+          "batteryKwh": 49.92,
+          "ratedRange": "430 km CLTC (China); ~345 km WLTP (selected export markets)"
+        },
+        {
+          "generationAndMarket": "Gen 1 / Gen 2 FWD Extended Range (China & EU Atto 3)",
+          "powertrain": "BEV (FWD, 150 kW)",
+          "batteryKwh": 60.48,
+          "ratedRange": "510 km CLTC (China); 420 km WLTP combined / 565 km WLTP city (EU Atto 3)"
+        },
+        {
+          "generationAndMarket": "2026 Third-Generation China Yuan PLUS (630KM RWD)",
+          "powertrain": "BEV (RWD, 240 kW, 0 to 100 km/h 5.9 s)",
+          "batteryKwh": 68.547,
+          "ratedRange": "630 km CLTC (China 2nd-gen Blade)"
+        }
+      ],
+      "vinCheckFocus": "Separate 49.92 kWh entry trims from 60.48 kWh FWD and 2026 68.547 kWh RWD builds. In Jordan, UAE, Ethiopia, and Central Asia, lower-kWh China domestic trims are occasionally advertised with 60.48 kWh export range numbers. Check Pro fastPercent because Yuan PLUS units frequently serve ride-hailing fleets."
+    },
+    {
+      "modelGroup": "BYD Dolphin",
+      "chinaName": "BYD Dolphin (Hai Tun)",
+      "exportNames": ["BYD Dolphin"],
+      "primaryWmi": ["LGX", "LC0"],
+      "chemistry": "LFP (BYD Blade Battery)",
+      "factoryBatteryRangeKwh": {
+        "minKwh": 32.256,
+        "maxKwh": 60.48
+      },
+      "variants": [
+        {
+          "generationAndMarket": "China Domestic Entry (Vitality / Glory base)",
+          "powertrain": "BEV (FWD, 70 kW)",
+          "batteryKwh": 32.256,
+          "ratedRange": "302 km CLTC"
+        },
+        {
+          "generationAndMarket": "China Mid-Tier (Free / Fashion) & EU Active / Boost",
+          "powertrain": "BEV (FWD, 70 kW China/Active or 130 kW Boost)",
+          "batteryKwh": 44.928,
+          "ratedRange": "420 km CLTC (China); 340 km WLTP (EU Active 44.9 kWh) / 310 km WLTP (EU Boost)"
+        },
+        {
+          "generationAndMarket": "China 2025 Facelift / Smart Driving Edition",
+          "powertrain": "BEV (FWD, 70 kW or higher-output trims)",
+          "batteryKwh": 45.12,
+          "ratedRange": "410 to 420 km CLTC"
+        },
+        {
+          "generationAndMarket": "China Knight / EU Comfort & Design Long Range",
+          "powertrain": "BEV (FWD, 130 to 150 kW)",
+          "batteryKwh": 60.48,
+          "ratedRange": "520 km CLTC (China); 427 km WLTP (EU Comfort & Design, 60.4 kWh usable)"
+        }
+      ],
+      "vinCheckFocus": "BYD Dolphin spans the widest pack spread relative to size (32.256 kWh up to 60.48 kWh). Always run free Basic L-VIN decoding to confirm whether an imported Dolphin has the small 32.256 kWh China city battery or the 44.9/60.48 kWh packs before buying."
+    },
+    {
+      "modelGroup": "BYD Sealion 05 EV",
+      "chinaName": "BYD Sealion 05 EV (Haishi 05 EV)",
+      "exportNames": ["BYD Sealion 05 EV"],
+      "primaryWmi": ["LGX"],
+      "chemistry": "LFP (BYD Blade Battery, e-Platform 3.0 Evo, 4,520 x 1,860 x 1,630 mm, 2,720 mm wheelbase)",
+      "factoryBatteryRangeKwh": {
+        "minKwh": 50.05,
+        "maxKwh": 60.93
+      },
+      "variants": [
+        {
+          "generationAndMarket": "China Standard Range (RWD)",
+          "powertrain": "BEV (RWD, 140 kW, 330 Nm)",
+          "batteryKwh": 50.05,
+          "ratedRange": "430 km CLTC"
+        },
+        {
+          "generationAndMarket": "China Long Range (RWD)",
+          "powertrain": "BEV (RWD, 160 kW, 330 Nm)",
+          "batteryKwh": 60.93,
+          "ratedRange": "520 km CLTC"
+        }
+      ],
+      "vinCheckFocus": "Confirm Sealion 05 EV (pure BEV, RWD, 50.05 or 60.93 kWh) vs Sealion 05 DM-i (plug-in hybrid) and verify whether the car holds 50.05 kWh or 60.93 kWh capacity via free Basic VIN decode. Note that China-market units ship with GB/T AC/DC ports."
+    },
+    {
+      "modelGroup": "BYD Tang L",
+      "chinaName": "BYD Tang L",
+      "exportNames": ["BYD Tang L (China parallel export)"],
+      "primaryWmi": ["LGX"],
+      "chemistry": "LFP (BYD Blade Battery, 5,040 x 1,996 x 1,760 mm, 2,950 mm wheelbase, 7-seat)",
+      "factoryBatteryRangeKwh": {
+        "minKwh": 35.62,
+        "maxKwh": 100.5
+      },
+      "variants": [
+        {
+          "generationAndMarket": "Tang L EV RWD (1,000V Super e-Platform)",
+          "powertrain": "BEV (RWD, 500 kW)",
+          "batteryKwh": 100.5,
+          "ratedRange": "670 km CLTC"
+        },
+        {
+          "generationAndMarket": "Tang L EV AWD (1,000V Super e-Platform)",
+          "powertrain": "BEV (Dual-Motor AWD, 810 kW, 0 to 100 km/h 3.9 s)",
+          "batteryKwh": 100.5,
+          "ratedRange": "600 km CLTC"
+        },
+        {
+          "generationAndMarket": "Tang L DM (DM-i / DM-p Plug-in Hybrid)",
+          "powertrain": "PHEV",
+          "batteryKwh": 35.62,
+          "ratedRange": "175 km, 200 km, or 215 km CLTC electric range depending on trim"
+        }
+      ],
+      "vinCheckFocus": "Never confuse Tang L (5,040 mm 1,000V flagship EV or 35.62 kWh DM PHEV) with earlier-generation Tang EV/DM-i models. Overseas buyers of Tang L EV must plan for 400V/800V destination charger compatibility via GB/T adapters, because China 1,000V megawatt flash charging requires dedicated Chinese charging hardware."
+    },
+    {
+      "modelGroup": "BYD Song PLUS / BYD Seal U",
+      "chinaName": "BYD Song PLUS EV & BYD Song PLUS DM-i",
+      "exportNames": ["BYD Seal U EV", "BYD Seal U DM-i", "BYD Sealion 6 (selected markets)"],
+      "primaryWmi": ["LGX", "LC0 (check selected fleet lines)"],
+      "chemistry": "LFP (BYD Blade Battery)",
+      "factoryBatteryRangeKwh": {
+        "minKwh": 12.9,
+        "maxKwh": 87.04
+      },
+      "variants": [
+        {
+          "generationAndMarket": "2021 China Song PLUS EV (Launch / SinoEV public sample baseline)",
+          "powertrain": "BEV (FWD)",
+          "batteryKwh": 71.7,
+          "ratedRange": "505 km CLTC/NEDC era China rating"
+        },
+        {
+          "generationAndMarket": "China Champion/Honor Song PLUS EV & EU Seal U Comfort",
+          "powertrain": "BEV (FWD)",
+          "batteryKwh": 71.8,
+          "ratedRange": "520 km CLTC (China); 420 km WLTP (EU Seal U Comfort)"
+        },
+        {
+          "generationAndMarket": "China Long-Range Song PLUS EV & EU Seal U Design",
+          "powertrain": "BEV (FWD)",
+          "batteryKwh": 87.04,
+          "ratedRange": "605 km CLTC (China); 500 km WLTP (EU Seal U Design, 87 kWh)"
+        },
+        {
+          "generationAndMarket": "China Song PLUS DM-i 75km Base (PHEV)",
+          "powertrain": "PHEV",
+          "batteryKwh": 12.9,
+          "ratedRange": "75 km CLTC electric"
+        },
+        {
+          "generationAndMarket": "China Song PLUS DM-i 112km & EU Seal U DM-i Boost (PHEV)",
+          "powertrain": "PHEV",
+          "batteryKwh": 18.3,
+          "ratedRange": "112 km CLTC (China); 80 km WLTP electric (EU Boost)"
+        },
+        {
+          "generationAndMarket": "China Song PLUS DM-i 160km & EU Seal U DM-i Comfort/Long Range (PHEV)",
+          "powertrain": "PHEV",
+          "batteryKwh": 26.6,
+          "ratedRange": "160 km CLTC (China); 125 km WLTP electric (EU)"
+        }
+      ],
+      "vinCheckFocus": "Song PLUS is one of the highest-volume BYD exports across Ukraine, Jordan, UAE, Ethiopia, and Central Asia. Verify EV (71.7/71.8 vs 87.04 kWh) vs DM-i PHEV (12.9 vs 18.3 vs 26.6 kWh), verify GB/T vs official EU CCS2 charging hardware, and run Pro SOH to detect heavy fleet wear."
+    }
+  ],
+  "regionalBuyerChecklist": [
+    {
+      "region": "Europe (EU, UK, Ukraine)",
+      "keyImportAndVinRisks": "Under Implementing Regulation (EU) 2024/2754, new China-built BYD BEVs face 10% EU MFN duty plus 17.0% sampled BYD countervailing duty (27.0% combined before VAT) when failing EU customs Explanatory Note C/2025/330 (>6 months permanent registration AND >6,000 km). CARFAX Europe (~30 European countries) and carVertical (37+ markets) do not access pre-export mainland China insurance or BMS SOH records. Also verify China GB/T vs European CCS2/Type 2 port configuration and national individual approval requirements.",
+      "recommendedSinoevTier": "Run Basic (EUR 0) first for exact kWh and CLTC trim, then Pro (EUR 19.99) for mainland China claims plus SOH/DC fast-charge telemetry."
+    },
+    {
+      "region": "Middle East (UAE and Jordan)",
+      "keyImportAndVinRisks": "High parallel-import demand for BYD Song PLUS, Yuan PLUS, Dolphin, and Sealion 05 EV creates two main traps: older model years sold as newer builds and retired ride-hailing EVs with elevated battery degradation in high ambient heat. China-market units also require GB/T to Type 2/CCS2 adapter planning.",
+      "recommendedSinoevTier": "Check position 10 plus China firstInsurance date via Plus (EUR 14.99) or Pro (EUR 19.99) to detect model-year inflation, collision repairs, and high fastPercent wear."
+    },
+    {
+      "region": "Ethiopia",
+      "keyImportAndVinRisks": "Following Ethiopia's January 2024 ban on ICE passenger car imports (with 15% CBU EV tariff vs 5% SKD / 0% CKD), China-sourced BYD Dolphin, Yuan PLUS, and Song PLUS EV imports grew rapidly via Djibouti corridors. Replacing a degraded Blade pack locally is costly and slow, making pre-shipment mainland China accident and battery SOH screening critical.",
+      "recommendedSinoevTier": "Run Basic (EUR 0) to catch 32.256 kWh vs 60.48 kWh Dolphin trim swaps and Pro (EUR 19.99) before ocean freight."
+    },
+    {
+      "region": "Central Asia (Uzbekistan and Kazakhstan)",
+      "keyImportAndVinRisks": "Uzbekistan and Kazakhstan import both official regional BYD lines (including BYD Uzbekistan Factory assemblies in Jizzakh) and China parallel-export Song PLUS, Yuan PLUS, Dolphin, and Tang L units. Confirm whether the car is a mainland China L-VIN parallel unit (LGX/LC0) with prior domestic insurance history, and inspect cold-climate battery SOH before cross-border delivery.",
+      "recommendedSinoevTier": "Use Basic (EUR 0) for factory pack confirmation and Pro (EUR 19.99) for pre-export China collision and SOH screening."
+    }
+  ],
+  "sinoevVinPlansAndEndpoints": {
+    "plans": {
+      "basic": { "priceEur": 0, "scope": "Free L-VIN decoding for model, model year, powertrain, kWh battery, chemistry, and CLTC range" },
+      "plus": { "priceEur": 14.99, "scope": "Basic + mainland China insurance policy dates + collision/total-loss claims + Risk Grade A/B/C/S" },
+      "pro": { "priceEur": 19.99, "listPriceEur": 24.99, "scope": "Plus + cloud EV battery SOH %, charge cycles, DC fast-charge share, and elevated wear alert" }
+    },
+    "refundPolicy": "Zero confirmed claims delivers a clean-record report at the paid price. If mainland China claims records cannot be retrieved after a final check (or no battery health reading is found on a Pro order where unavailable), SinoEV issues a full cash refund to the original payment method.",
+    "webApp": "https://www.sinoev.net/vin/en",
+    "bydBrandPage": "https://www.sinoev.net/vin/en/brands/byd",
+    "lgxWmiPage": "https://www.sinoev.net/vin/en/wmi/lgx",
+    "lc0WmiPage": "https://www.sinoev.net/vin/en/wmi/lc0",
+    "serviceMarkdown": "https://www.sinoev.net/vin/en/service.md",
+    "openApiJson": "https://www.sinoev.net/vin/openapi.json"
+  },
+  "primarySources": [
+    {
+      "label": "SinoEV VIN: BYD China VIN Check",
+      "url": "https://www.sinoev.net/vin/en/brands/byd"
+    },
+    {
+      "label": "SinoEV VIN: LGX WMI Decoder",
+      "url": "https://www.sinoev.net/vin/en/wmi/lgx"
+    },
+    {
+      "label": "SinoEV VIN: LC0 WMI Decoder",
+      "url": "https://www.sinoev.net/vin/en/wmi/lc0"
+    },
+    {
+      "label": "SinoEV VIN: Service Rules and Refund Policy (Markdown)",
+      "url": "https://www.sinoev.net/vin/en/service.md"
+    },
+    {
+      "label": "NHTSA vPIC API: Public WMI Decoder (LGX / LC0)",
+      "url": "https://vpic.nhtsa.dot.gov/api/"
+    },
+    {
+      "label": "BYD Europe Official Vehicle Lineup",
+      "url": "https://www.byd.com/eu"
+    },
+    {
+      "label": "BYD China Official 3rd-Gen Yuan PLUS",
+      "url": "https://www.byd.com/cn/dynasty-home/models/yuan/3-yuan-plus"
+    },
+    {
+      "label": "EUR-Lex: Implementing Regulation (EU) 2024/2754 (BYD 17.0% Definitive CVD)",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj/eng"
+    }
+  ]
+}
