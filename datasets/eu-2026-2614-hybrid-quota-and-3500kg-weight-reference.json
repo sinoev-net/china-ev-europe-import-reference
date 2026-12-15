@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "eu-2026-2614-hybrid-quota-and-3500kg-weight-reference",
+  "updatedAt": "2026-12-15",
+  "reviewedAt": "2026-12-14",
+  "operator": {
+    "brand": "SinoEV",
+    "legalEntity": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "hongKongBrn": "76773348",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "website": "https://www.sinoev.net",
+    "email": "hi@sinoev.net",
+    "telephone": "+852 6495 3251"
+  },
+  "scope": {
+    "vehicleStatus": "Used China-market passenger PHEV and EREV vehicles imported into the EU and EEA",
+    "canonicalGuideUrl": "https://www.sinoev.net/guides/china-flagship-phev-erev-europe-import?utm_source=github&utm_campaign=eu_phev_quota_20261215",
+    "disclaimer": "All landed-tax rules describe used-vehicle import regimes only and exclude new-car subsidies. Individual vehicle quotes require the specific VIN and destination country."
+  },
+  "euHybridSafeguard2026_2614": {
+    "regulation": "Commission Implementing Regulation (EU) 2026/2614",
+    "adoptedDate": "2026-11-23",
+    "effectiveWindow": {
+      "startDate": "2026-12-01",
+      "endDate": "2027-06-18",
+      "durationDays": 200
+    },
+    "coveredNewHybridCnHeadings": [
+      "CN ex 8703 40 10",
+      "CN ex 8703 50 00",
+      "CN ex 8703 60 10",
+      "CN ex 8703 70 00"
+    ],
+    "chinaTotalNewQuotaUnits": 191780,
+    "tranches": [
+      {
+        "tranche": 1,
+        "windowStart": "2026-12-01",
+        "windowEnd": "2027-02-28",
+        "chinaQuotaUnits": 86301
+      },
+      {
+        "tranche": 2,
+        "windowStart": "2027-03-01",
+        "windowEnd": "2027-05-31",
+        "chinaQuotaUnits": 88219
+      },
+      {
+        "tranche": 3,
+        "windowStart": "2027-06-01",
+        "windowEnd": "2027-06-18",
+        "chinaQuotaUnits": 17260
+      }
+    ],
+    "borderImpact": "Applies to new hybrid imports; once a tranche fills, EU customs blocks further new imports from China until the next window. Qualifying used PHEVs under CN 8703 60 90 are excluded from the new-hybrid quota."
+  },
+  "euErevCvd2024_2754": {
+    "regulation": "Commission Implementing Regulation (EU) 2024/2754 Article 1(1)",
+    "cnHeading": "CN ex 8703 80 10",
+    "taricCode": "8703 80 10 10",
+    "scope": "New vehicles propelled solely by electric motors including series range extenders (EREV / auxiliary power unit)",
+    "mfnDutyPercent": 10.0,
+    "companyCvdRatesPercent": {
+      "bydGroup": 17.0,
+      "geelyGroup": 18.8,
+      "cooperatingOther": 20.7,
+      "residualNonCooperating": 35.3
+    }
+  },
+  "euUsedThresholdC2025_330": {
+    "reference": "EU Customs Explanatory Note C/2025/330",
+    "cumulativeConditions": [
+      "Permanent non-temporary registration older than 6 months",
+      "Odometer reading strictly above 6,000 km"
+    ],
+    "usedCnHeadings": {
+      "usedParallelPhev": "CN 8703 60 90",
+      "usedBevOrErev": "CN 8703 80 90"
+    },
+    "qualifyingDuty": "Ordinary 10% EU MFN customs duty plus destination import VAT and national CO2 registration tax",
+    "lowMileageRiskRangeKm": "100 to 4,500 km listings fall below 6,000 km and remain exposed to (EU) 2026/2614 hybrid quotas or (EU) 2024/2754 BEV/EREV CVD"
+  },
+  "euCategoryBLicenceWeightLimit": {
+    "currentDirective": "Directive 2006/126/EC",
+    "currentCategoryBCeilingKg": 3500,
+    "futureDirective": "Directive (EU) 2025/2205",
+    "futureDirectivePublished": "2025-11",
+    "futureAlternativeFuelCategoryBCeilingKg": 4250,
+    "futureLicenceHoldingRequirementYears": 2,
+    "memberStateTranspositionDeadline": "2028-11-26",
+    "generalApplicationDate": "2029-11-26",
+    "verifiedHeavyFlagshipExample": {
+      "model": "2025 ZEEKR 9X (70 kWh 6-seat China trim)",
+      "curbMassKg": "3,045 to 3,150",
+      "permissibleGrossVehicleMassKg": "3,615 to 3,660",
+      "exceedsCurrentCategoryBLimit": true,
+      "buyerAction": "Confirm exact VIN manufacturer plate gross mass and verify Category C1 licence or national weight derogation before importing in 2026 or 2027"
+    }
+  },
+  "catalogFlagshipMatrix": [
+    {
+      "model": "ZEEKR 9X (2026 Ultra 55 kWh / 70 kWh)",
+      "powertrainArchitecture": "Parallel PHEV (mechanical plus electric drive)",
+      "batteryKwh": [55.1, 70.0],
+      "electricRangeCltcKm": [288, 410],
+      "electricRangeWltcKm": [230, 328],
+      "lowMileageBorderExposure": "New hybrid under CN ex 8703 60 10 subject to (EU) 2026/2614 quota windows if <= 6 months or <= 6,000 km"
+    },
+    {
+      "model": "ZEEKR 8X (2026 Max 70 kWh)",
+      "powertrainArchitecture": "Parallel PHEV (mechanical plus electric drive)",
+      "batteryKwh": [70.0],
+      "electricRangeCltcKm": [410],
+      "electricRangeWltcKm": [328],
+      "lowMileageBorderExposure": "Subject to (EU) 2026/2614 new-hybrid safeguard quota until exceeding 6 months and 6,000 km"
+    },
+    {
+      "model": "Fangchengbao Ti7 (2026 Max)",
+      "powertrainArchitecture": "Parallel PHEV (BYD DM architecture)",
+      "batteryKwh": [50.0],
+      "electricRangeCltcKm": [315],
+      "electricRangeWltcKm": null,
+      "lowMileageBorderExposure": "Subject to (EU) 2026/2614 new-hybrid safeguard quota until exceeding 6 months and 6,000 km"
+    },
+    {
+      "model": "BYD Leopard 5 (2026 Max)",
+      "powertrainArchitecture": "Parallel PHEV (BYD DM architecture)",
+      "batteryKwh": [47.8],
+      "electricRangeCltcKm": [210],
+      "electricRangeWltcKm": [160],
+      "lowMileageBorderExposure": "Subject to (EU) 2026/2614 new-hybrid safeguard quota until exceeding 6 months and 6,000 km"
+    },
+    {
+      "model": "TANK 400 / 500 / 700 Hi4-Z (2026 trims)",
+      "powertrainArchitecture": "Parallel PHEV (dual-motor plus mechanical drive)",
+      "batteryKwh": [59.05],
+      "electricRangeCltcKm": null,
+      "electricRangeWltcKm": "190 to 201",
+      "lowMileageBorderExposure": "Subject to (EU) 2026/2614 new-hybrid quota when imported before clearing C/2025/330 used thresholds"
+    },
+    {
+      "model": "Lynk & Co 900 (2026 trims)",
+      "powertrainArchitecture": "Parallel PHEV",
+      "batteryKwh": [44.85],
+      "electricRangeCltcKm": [220],
+      "electricRangeWltcKm": [185],
+      "lowMileageBorderExposure": "Subject to (EU) 2026/2614 new-hybrid quota when imported before clearing C/2025/330 used thresholds"
+    },
+    {
+      "model": "YANGWANG U8L (2026 Dingshi 6-seat China trim)",
+      "powertrainArchitecture": "Series EREV (engine acts solely as generator)",
+      "batteryKwh": [56.58],
+      "systemOutputKw": 880,
+      "electricRangeCltcKm": [230],
+      "combinedRangeCltcKm": 1205,
+      "lowMileageBorderExposure": "Subject to (EU) 2024/2754 BEV/EREV CVD (17.0% BYD rate plus 10% MFN) if under 6 months or 6,000 km"
+    },
+    {
+      "model": "Xiaomi SkyNomad N90 (2026 Max 7-seat China trim)",
+      "powertrainArchitecture": "Series EREV (range extender architecture)",
+      "batteryKwh": [76.0],
+      "systemOutputKw": 310,
+      "electricRangeCltcKm": [464],
+      "combinedRangeCltcKm": 1705,
+      "lowMileageBorderExposure": "Exposed to 35.3% residual CVD plus 10% MFN under (EU) 2024/2754 if below C/2025/330 used thresholds"
+    },
+    {
+      "model": "AITO M9 (2026 EREV Max+ 5-seat China trim)",
+      "powertrainArchitecture": "Series EREV (auxiliary power unit)",
+      "batteryKwh": [60.0],
+      "systemOutputKw": 497,
+      "electricRangeCltcKm": [340],
+      "electricRangeWltcKm": [280],
+      "lowMileageBorderExposure": "Exposed to (EU) 2024/2754 EREV countervailing duty above 10% MFN if under 6 months or 6,000 km"
+    }
+  ],
+  "chargingAndApprovalCheckpoints": {
+    "acChargingLimit": "China GB/T 20234.2 uses single-phase AC, capping an 11 kW 3-phase EU wallbox at ~3.7 kW (230 V at 16 A) or ~7 kW on a 32 A single-phase circuit (around 15 hours to charge a 55 kWh pack).",
+    "dcFastCharging": "Requires tested CCS2-to-GB/T 20234.3 / GB/T 27930-2023 DC handshake compatibility.",
+    "emissionsAndIndividualApproval": "No BEV emissions exemption applies under German section 21 StVZO, Dutch RDW Lelystad, Austrian Landespruefstelle, or Swiss MFK because an onboard combustion engine is fitted; Euro 6e / 6e-bis conformity, UN R100, UN R10, UN R13-H, and national CO2 taxes (NL BPM, AT NoVA) must be verified before shipping.",
+    "chinaPreExportVinCheck": "CARFAX Europe and autoDNA do not cover mainland China insurance history; check 17-character L-VINs online via https://www.sinoev.net/vin?utm_source=github&utm_campaign=eu_phev_quota_20261215 (H-prefix VINs such as HXM or HLX require manual check via support@sinoev.net)."
+  },
+  "primarySources": [
+    {
+      "id": "eu-2026-2614",
+      "title": "EUR-Lex, Commission Implementing Regulation (EU) 2026/2614: provisional safeguard quotas on new hybrids",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj/eng"
+    },
+    {
+      "id": "eu-2024-2754",
+      "title": "EUR-Lex, Commission Implementing Regulation (EU) 2024/2754: BEV and range-extender countervailing duties",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj/eng"
+    },
+    {
+      "id": "eu-c2025-330",
+      "title": "EUR-Lex, EU customs Explanatory Note C/2025/330: 6 months and 6,000 km used-vehicle criteria",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202500330"
+    },
+    {
+      "id": "eu-858",
+      "title": "EUR-Lex, Regulation (EU) 2018/858 (consolidated 2026-08-02): EU and national individual vehicle approval",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R0858-20260802"
+    },
+    {
+      "id": "eu-2006-126",
+      "title": "EUR-Lex, Directive 2006/126/EC on driving licences: 3,500 kg Category B maximum authorised mass",
+      "url": "https://eur-lex.europa.eu/eli/dir/2006/126/oj/eng"
+    },
+    {
+      "id": "eu-2025-2205",
+      "title": "EUR-Lex, Directive (EU) 2025/2205 on driving licences: 4,250 kg alternative-fuel Category B transition",
+      "url": "https://eur-lex.europa.eu/eli/dir/2025/2205/oj/eng"
+    },
+    {
+      "id": "sinoev-m4-guide",
+      "title": "SinoEV, Import a used China flagship PHEV or EREV to Europe",
+      "url": "https://www.sinoev.net/guides/china-flagship-phev-erev-europe-import?utm_source=github&utm_campaign=eu_phev_quota_20261215"
+    },
+    {
+      "id": "sinoev-zeekr-9x",
+      "title": "SinoEV, ZEEKR 9X public model reference (PHEV)",
+      "url": "https://www.sinoev.net/en-de/cars/zeekr-9x?utm_source=github&utm_campaign=eu_phev_quota_20261215"
+    },
+    {
+      "id": "sinoev-charging",
+      "title": "SinoEV, What to check about charging before importing a car",
+      "url": "https://www.sinoev.net/guides/charging-before-import?utm_source=github&utm_campaign=eu_phev_quota_20261215"
+    }
+  ]
+}
