@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "1.3.0",
+  "datasetId": "switzerland-poland-used-china-ev-import-tax-compliance-2026",
+  "updatedAt": "2026-12-22",
+  "license": "CC-BY-4.0",
+  "scope": "used-vehicles-only",
+  "scopeNote": "All tax formulas and compliance procedures apply strictly to qualifying used China-market passenger vehicles (BEV, PHEV, and EREV). New-car subsidies and dealer incentives are excluded.",
+  "publisher": {
+    "brand": "SinoEV",
+    "website": "https://www.sinoev.net",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (https://www.sinoev.net) is a China-market vehicle research and export sourcing service for European buyers. It is unrelated to battery or powertrain manufacturers using similar names."
+  },
+  "canonicalReferences": {
+    "switzerlandGuideHtml": "https://www.sinoev.net/guides/import-used-china-ev-switzerland?utm_source=github&utm_campaign=eu_import_repo_20261222",
+    "switzerlandGuideMarkdown": "https://www.sinoev.net/guides/import-used-china-ev-switzerland.md",
+    "flagshipPhevErevGuide": "https://www.sinoev.net/guides/china-flagship-phev-erev-europe-import?utm_source=github&utm_campaign=eu_import_repo_20261222",
+    "germanyGuide": "https://www.sinoev.net/guides/register-china-car-germany?utm_source=github&utm_campaign=eu_import_repo_20261222",
+    "netherlandsGuide": "https://www.sinoev.net/guides/import-used-china-ev-netherlands?utm_source=github&utm_campaign=eu_import_repo_20261222",
+    "chargingGuide": "https://www.sinoev.net/guides/charging-before-import?utm_source=github&utm_campaign=eu_import_repo_20261222",
+    "vinCheckHome": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=eu_import_repo_20261222"
+  },
+  "executiveSummary": "Direct import of a qualifying used China-market BEV into Switzerland incurs 0% industrial customs duty, 4% Automobilsteuer (AStG SR 641.51), and 8.1% import MWST (12.424% compound on CIF), sitting outside EU countervailing duties under (EU) 2024/2754 and EU hybrid safeguard quotas under (EU) 2026/2614 when routed via EU ports under T1 transit. By contrast, Poland applies EU customs rules (C/2025/330: over 6 months permanently registered AND over 6,000 km), 10% EU MFN duty, 0% BEV excise (art. 109a) or 0% PHEV <= 2,000 cm3 excise until 2029-12-31 (art. 163a), and 23% import VAT, producing 35.30% compound border tax for a qualifying used BEV versus 78.72% if a low-mileage BEV triggers the 35.3% residual EU countervailing duty.",
+  "fourCountryBorderTaxComparison": {
+    "assumption": "Illustrative 35,000 unit CIF example (CHF for Switzerland, EUR for EU Member States), excluding commercial freight quotes, brokerage, lab homologation, and vehicle modifications.",
+    "rows": [
+      {
+        "country": "Switzerland",
+        "code": "CH",
+        "customsUnion": "Non-EU / Non-EEA",
+        "scenario": "Direct used BEV (T1 transit if via Rotterdam or Bremerhaven)",
+        "customsDutyRatePct": 0.0,
+        "supplementaryLevyOrCvd": "4.0% Automobilsteuer (CHF 1,400.00)",
+        "importVatRatePct": 8.1,
+        "importVatAmount": "CHF 2,948.40 (on CHF 36,400)",
+        "totalStatutoryBorderTax": "CHF 4,348.40",
+        "compoundPctOnCif": 12.424
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "customsUnion": "EU Member State",
+        "scenario": "Qualifying used BEV (> 6 months AND > 6,000 km, C/2025/330)",
+        "customsDutyRatePct": 10.0,
+        "supplementaryLevyOrCvd": "EUR 0.00 (outside new-BEV CVD)",
+        "importVatRatePct": 19.0,
+        "importVatAmount": "EUR 7,315.00 (on EUR 38,500)",
+        "totalStatutoryBorderTax": "EUR 10,815.00",
+        "compoundPctOnCif": 30.90
+      },
+      {
+        "country": "Austria",
+        "code": "AT",
+        "customsUnion": "EU Member State",
+        "scenario": "Qualifying used BEV (> 6 months AND > 6,000 km, C/2025/330)",
+        "customsDutyRatePct": 10.0,
+        "supplementaryLevyOrCvd": "EUR 0.00 (0% BEV NoVA)",
+        "importVatRatePct": 20.0,
+        "importVatAmount": "EUR 7,700.00 (on EUR 38,500)",
+        "totalStatutoryBorderTax": "EUR 11,200.00",
+        "compoundPctOnCif": 32.00
+      },
+      {
+        "country": "Poland",
+        "code": "PL",
+        "customsUnion": "EU Member State",
+        "scenario": "Qualifying used BEV (> 6 months AND > 6,000 km, C/2025/330)",
+        "customsDutyRatePct": 10.0,
+        "supplementaryLevyOrCvd": "0% Akcyza (art. 109a, PUESC exemption certificate required)",
+        "importVatRatePct": 23.0,
+        "importVatAmount": "EUR 8,855.00 (on EUR 38,500)",
+        "totalStatutoryBorderTax": "EUR 12,355.00",
+        "compoundPctOnCif": 35.30
+      },
+      {
+        "country": "Austria",
+        "code": "AT",
+        "customsUnion": "EU Member State",
+        "scenario": "Low-mileage BEV failing C/2025/330 (35.3% residual CVD)",
+        "customsDutyRatePct": 10.0,
+        "supplementaryLevyOrCvd": "35.3% CVD (EUR 12,355.00)",
+        "importVatRatePct": 20.0,
+        "importVatAmount": "EUR 10,171.00 (on EUR 50,855)",
+        "totalStatutoryBorderTax": "EUR 26,026.00",
+        "compoundPctOnCif": 74.36
+      },
+      {
+        "country": "Poland",
+        "code": "PL",
+        "customsUnion": "EU Member State",
+        "scenario": "Low-mileage BEV failing C/2025/330 (35.3% residual CVD)",
+        "customsDutyRatePct": 10.0,
+        "supplementaryLevyOrCvd": "35.3% CVD (EUR 12,355.00) + 0% BEV Akcyza",
+        "importVatRatePct": 23.0,
+        "importVatAmount": "EUR 11,696.65 (on EUR 50,855)",
+        "totalStatutoryBorderTax": "EUR 27,551.65",
+        "compoundPctOnCif": 78.72
+      }
+    ]
+  },
+  "switzerland": {
+    "customsDutyPct": 0.0,
+    "customsDutyEffectiveDate": "2024-01-01",
+    "automobilsteuerPct": 4.0,
+    "automobilsteuerStatute": "AStG SR 641.51",
+    "importMwstPct": 8.1,
+    "compoundFormula": "(CIF * 0.04) + ((CIF * 1.04) * 0.081) = CIF * 0.12424",
+    "transitRequirement": "Use T1 customs transit when shipping via EU ports such as Rotterdam or Bremerhaven to avoid clearing into EU free circulation.",
+    "co2FleetTargetGPerKmWltp": 93.6,
+    "co2UsedBoundary": [
+      {
+        "ageAtSwissCustomsStamp": "Under 6 months",
+        "odometer": "Any mileage (including over 5,000 km)",
+        "status": "Subject to Swiss CO2 rules and digital ASTRA portal filing",
+        "note": "BEVs emit 0 g/km (CHF 0 sanction after filing); PHEVs/EREVs require WLTP CO2 proof."
+      },
+      {
+        "ageAtSwissCustomsStamp": "6 to 12 months",
+        "odometer": "5,000 km or less",
+        "status": "Subject to Swiss CO2 rules and digital ASTRA portal filing",
+        "note": "Low-mileage China imports trigger CO2 enforcement before cantonal plates."
+      },
+      {
+        "ageAtSwissCustomsStamp": "6 to 12 months",
+        "odometer": "More than 5,000 km",
+        "status": "Exempt as qualifying used vehicle",
+        "note": "No ASTRA CO2 levy assessment at registration."
+      },
+      {
+        "ageAtSwissCustomsStamp": "More than 12 months",
+        "odometer": "Any mileage",
+        "status": "Exempt as qualifying used vehicle",
+        "note": "Exempt regardless of odometer reading."
+      }
+    ],
+    "clearanceAndMfk": {
+      "declarationSystem": "e-dec",
+      "customsReportForm": "BAZG Form 13.20 A (Pruefungsbericht)",
+      "accreditedTestingBodies": ["DTC Dynamic Test Center AG", "FAKT AG"],
+      "cantonZurich2026UnitComponentsChf": {
+        "inspectionUnit": 30,
+        "form1320aCheck": 30,
+        "technicalReviewPerHour": 180,
+        "registrationDocument": 42,
+        "standardPlatePair": 40,
+        "note": "Published Canton Zurich unit components only, not an all-inclusive China-EV homologation quote."
+      }
+    },
+    "swissReferenceModels": [
+      { "model": "Xiaomi SkyNomad N90", "powertrain": "EREV AWD, 76 kWh, 310 kW (Max 7-seat)", "ratedRange": "464 km CLTC electric (1,705 km combined)", "keyCheck": "WLTP CO2 proof if under 12m and 5,000 km plus emissions evidence." },
+      { "model": "Xiaomi YU7", "powertrain": "BEV, 73 kWh, 96.3 kWh or 101.7 kWh packs", "ratedRange": "643 km CLTC (2026 Standard RWD baseline)", "keyCheck": "0 g/km CO2; confirm exact battery kWh, DTC/FAKT docs and AC/DC adapters." },
+      { "model": "Xiaomi SU7 (2026 refresh)", "powertrain": "BEV, 73 kWh, 96.3 kWh or 101.7 kWh packs", "ratedRange": "720 km to 902 km CLTC", "keyCheck": "Verify 2024 (400V/800V) vs 2026 (752V/897V) platform via VIN." },
+      { "model": "ZEEKR 9X", "powertrain": "PHEV 4WD, 55.1 kWh or 70 kWh trims", "ratedRange": "288 km CLTC / 230 km WLTC (55.1 kWh Ultra)", "keyCheck": "Verify VIN gross mass plate (70 kWh 6-seat reaches 3,615 to 3,660 kg vs 3,500 kg Category B limit)." },
+      { "model": "Li Auto i9 Home", "powertrain": "BEV AWD, 101 kWh, 400 kW (6-seat)", "ratedRange": "705 km CLTC", "keyCheck": "Confirm Swiss MFK gross weight cap, noise/EMC files and charging hardware." }
+    ],
+    "officialSources": [
+      "https://www.bazg.admin.ch/en/vehicle-import-switzerland-customs-taxes",
+      "https://www.bazg.admin.ch/en/automobile-tax",
+      "https://www.bfe.admin.ch/en/car-co2",
+      "https://www.astra.admin.ch/en/vehicle-import",
+      "https://www.fedlex.admin.ch/eli/cc/2012/856/de",
+      "https://www.zh.ch/de/mobilitaet/fahrzeuge-kontrollschilder/import-fahrzeuge.html"
+    ]
+  },
+  "poland": {
+    "euUsedThreshold": "C/2025/330: permanent registration over 6 months AND odometer over 6,000 km",
+    "mfnCustomsDutyPct": 10.0,
+    "importVatPct": 23.0,
+    "vatBase": "Customs value (CIF to EU entry) + customs duty (+ CVD if applicable) + excise duty (when non-zero)",
+    "exciseRatesUstawaOPodatkuAkcyzowym": [
+      { "powertrain": "BEV / Hydrogen FCEV", "engineCc": "N/A", "ratePct": 0.0, "statuteAndExpiry": "art. 109a ust. 1 (permanent exemption; certificate via tax office / PUESC required)" },
+      { "powertrain": "PHEV (plug-in hybrid)", "engineCc": "2,000 cm3 or less", "ratePct": 0.0, "statuteAndExpiry": "art. 163a ust. 1 (temporary exemption extended through 2029-12-31; certificate required)" },
+      { "powertrain": "PHEV (plug-in hybrid)", "engineCc": "2,001 to 3,500 cm3", "ratePct": 9.3, "statuteAndExpiry": "Preferential 50% reduction from standard 18.6% rate" },
+      { "powertrain": "PHEV (plug-in hybrid)", "engineCc": "Over 3,500 cm3", "ratePct": 18.6, "statuteAndExpiry": "Standard large-displacement excise rate" },
+      { "powertrain": "Conventional HEV (non-plug-in)", "engineCc": "2,000 cm3 or less", "ratePct": 1.55, "statuteAndExpiry": "Reduced hybrid excise rate (does not qualify for 0% art. 163a)" }
+    ],
+    "filingDeadlines": "AKC-US filing via PUESC or tax office within 14 days of tax obligation arising; payment (where non-zero) within 30 days.",
+    "homologationNoEuCoc": {
+      "authority": "Dyrektor Transportowego Dozoru Technicznego (TDT)",
+      "procedure": "Krajowe indywidualne dopuszczenie pojazdu (national individual vehicle approval)",
+      "steps": [
+        "Technical verification / testing by designated service (e.g. ITS) confirming lighting, noise, EMC, and high-voltage safety",
+        "Standard OSKP roadworthiness inspection in Poland",
+        "Sworn Polish translations of purchase invoice and foreign registration records",
+        "TDT application (in person, post, ePUAP, or e-Doreczenia) for individual approval decision",
+        "Excise exemption certificate or payment proof (PUESC / AKC-US), customs clearance proof, OC insurance, and registration at Wydzial Komunikacji"
+      ]
+    },
+    "officialSources": [
+      "https://www.podatki.gov.pl/akcyza/",
+      "https://puesc.gov.pl/",
+      "https://www.tdt.gov.pl/",
+      "https://www.biznes.gov.pl/pl/opisy-procedur/-/proc/698",
+      "https://eur-lex.europa.eu/eli/C/2025/330/oj/eng",
+      "https://eur-lex.europa.eu/eli/reg_impl/2024/2754/oj/eng"
+    ]
+  },
+  "chargingCaveat": {
+    "portStandard": "China-market EVs and PHEVs use GB/T 20234.2 (AC) and GB/T 20234.3 (DC) instead of European Type 2 and CCS2.",
+    "acWallboxReality": "Single-phase GB/T onboard chargers typically draw around 3.7 kW AC on European 11 kW three-phase home wallboxes (230 V at 16 A).",
+    "dcAdapterNote": "Confirm active CCS2-to-GB/T DC adapter handshake compatibility for the exact model year and software build before deposit."
+  },
+  "multilingualQa": {
+    "en": [
+      {
+        "q": "What is the total border tax when importing a used China EV directly into Switzerland in 2026?",
+        "a": "12.424% compound on CIF: 0% industrial customs duty, 4% Automobilsteuer (AStG SR 641.51), and 8.1% import MWST on CIF plus automobile tax, avoiding EU CVD when moved under T1 transit."
+      },
+      {
+        "q": "How much tax applies to a qualifying used China BEV imported into Poland in 2026?",
+        "a": "35.30% compound on CIF: 10% EU MFN duty, 0% BEV excise (art. 109a with PUESC exemption certificate), and 23% import VAT on CIF plus duty. Failing C/2025/330 (>6m AND >6,000 km) at 35.3% residual CVD raises the stack to 78.72%."
+      }
+    ],
+    "de": [
+      {
+        "q": "Wie hoch ist die Einfuhrabgabe fuer ein gebrauchtes China-Elektroauto in der Schweiz 2026?",
+        "a": "Effektiv 12,424% auf den CIF-Wert: 0% Industriezoll (seit 2024), 4% Automobilsteuer (AStG SR 641.51) und 8,1% Einfuhr-MWST. Bei Lieferung ueber EU-Haefen wie Rotterdam per T1-Transit durchfuehren, um EU-Ausgleichszoelle zu vermeiden."
+      },
+      {
+        "q": "Ab wann gilt ein importiertes Fahrzeug bei der Schweizer CO2-Abgabe als gebraucht?",
+        "a": "Nach BFE/ASTRA gilt die Befreiung ab mehr als 12 Monaten auslaendischer Zulassung (unabhaengig vom Kilometerstand) oder bei 6 bis 12 Monaten mit mehr als 5.000 km am Zollstempel auf Formular 13.20 A."
+      }
+    ],
+    "pl": [
+      {
+        "q": "Ile wynosi akcyza i podatek od uzywanego samochodu elektrycznego lub PHEV z Chin w Polsce w 2026 roku?",
+        "a": "Dla BEV akcyza wynosi 0% bezterminowo (art. 109a), a dla hybryd plug-in PHEV z silnikiem do 2000 cm3 obowiazuje 0% do 31 grudnia 2029 r. (art. 163a), przy koniecznosci uzyskania zaswiadczenia o zwolnieniu (PUESC). Cło MFN wynosi 10%, a VAT importowy 23%, co daje 35,30% lacznie dla kwalifikowanego BEV (C/2025/330: >6 miesiecy i >6000 km)."
+      },
+      {
+        "q": "Co dzieje sie, gdy auto z Chin nie ma europejskiego CoC przy rejestracji w Polsce?",
+        "a": "Nalezy uzyskac krajowe indywidualne dopuszczenie jednostkowe pojazdu od Dyrektora TDT wraz z badaniami uprawnionej jednostki (np. ITS), badaniem OSKP i tlumaczeniami przysieglymi dokumentow."
+      }
+    ]
+  }
+}
