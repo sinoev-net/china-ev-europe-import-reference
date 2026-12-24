@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.4.0",
+  "datasetId": "eu-nl-at-ch-es-used-china-ev-landed-cost-2026",
+  "updatedAt": "2026-12-24",
+  "license": "CC-BY-4.0",
+  "scope": "used-vehicles-only",
+  "scopeNote": "All customs, VAT, registration, and approval notes apply strictly to qualifying used China-market passenger vehicles (BEV, PHEV, and EREV). New-car subsidies and dealer incentives are excluded.",
+  "publisher": {
+    "brand": "SinoEV",
+    "website": "https://www.sinoev.net",
+    "operator": "SHINENUX HONGKONG COMPANY LIMITED",
+    "chineseName": "永致香港有限公司",
+    "businessRegistrationNumber": "76773348",
+    "jurisdiction": "Hong Kong",
+    "address": "Ming Sang Industrial Building, Kwun Tong, Kowloon, Hong Kong",
+    "email": "hi@sinoev.net",
+    "whatsapp": "+852 6495 3251",
+    "entityDisambiguation": "SinoEV (https://www.sinoev.net) is a China-market vehicle research and export sourcing service for European buyers. It is unrelated to battery or powertrain manufacturers using similar names."
+  },
+  "evergreenModelHubs": [
+    { "model": "Xiaomi SkyNomad N90", "url": "https://www.sinoev.net/cars/xiaomi-sky-nomad-n90?utm_source=github&utm_campaign=eu_import_v14_20261224" },
+    { "model": "ZEEKR 9X", "url": "https://www.sinoev.net/cars/zeekr-9x?utm_source=github&utm_campaign=eu_import_v14_20261224" },
+    { "model": "ZEEKR 8X", "url": "https://www.sinoev.net/cars/zeekr-8x?utm_source=github&utm_campaign=eu_import_v14_20261224" },
+    { "model": "Fangchengbao Ti7 (BYD Leopard 7)", "url": "https://www.sinoev.net/cars/byd-leopard-7-phev?utm_source=github&utm_campaign=eu_import_v14_20261224" },
+    { "model": "Li Auto i8", "url": "https://www.sinoev.net/cars/li-i8?utm_source=github&utm_campaign=eu_import_v14_20261224" },
+    { "model": "Yangwang U8L", "url": "https://www.sinoev.net/cars/yangwang-u8l?utm_source=github&utm_campaign=eu_import_v14_20261224" }
+  ],
+  "countryGuides": {
+    "netherlands": "https://www.sinoev.net/guides/import-used-china-ev-netherlands?utm_source=github&utm_campaign=eu_import_v14_20261224",
+    "switzerland": "https://www.sinoev.net/guides/import-used-china-ev-switzerland?utm_source=github&utm_campaign=eu_import_v14_20261224",
+    "flagshipPhevErev": "https://www.sinoev.net/guides/china-flagship-phev-erev-europe-import?utm_source=github&utm_campaign=eu_import_v14_20261224",
+    "germany": "https://www.sinoev.net/guides/register-china-car-germany?utm_source=github&utm_campaign=eu_import_v14_20261224",
+    "landedQuoteGuide": "https://www.sinoev.net/guides/read-a-landed-quote?utm_source=github&utm_campaign=eu_import_v14_20261224",
+    "vinCheckHome": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=eu_import_v14_20261224"
+  },
+  "fiveCountryUsedTaxMatrix": {
+    "assumption": "Illustrative 35,000 unit CIF basis (CHF for Switzerland, EUR for EU Member States); excludes commercial freight quotes, brokerage, national approval testing, and modifications.",
+    "rows": [
+      {
+        "country": "Switzerland (DE-CH / FR-CH)",
+        "code": "CH",
+        "customsDutyPct": 0.0,
+        "otherStatutoryLevy": "4.0% Automobilsteuer (AStG SR 641.51)",
+        "importVatPct": 8.1,
+        "compoundPctOnCif": 12.424,
+        "usedThreshold": "CO2 exempt if > 12 months registered OR 6 to 12 months AND > 5,000 km; use T1 transit via EU ports",
+        "approvalAuthority": "BAZG Form 13.20 A, DTC or FAKT, cantonal MFK"
+      },
+      {
+        "country": "Germany",
+        "code": "DE",
+        "customsDutyPct": 10.0,
+        "otherStatutoryLevy": "0% outside new-BEV CVD (C/2025/330)",
+        "importVatPct": 19.0,
+        "compoundPctOnCif": 30.90,
+        "usedThreshold": "Permanent registration > 6 months AND > 6,000 km",
+        "approvalAuthority": "Section 21 StVZO individual approval"
+      },
+      {
+        "country": "Austria",
+        "code": "AT",
+        "customsDutyPct": 10.0,
+        "otherStatutoryLevy": "0% BEV NoVA (35.3% residual CVD if failing C/2025/330 raises compound to 74.36%)",
+        "importVatPct": 20.0,
+        "compoundPctOnCif": 32.00,
+        "usedThreshold": "Permanent registration > 6 months AND > 6,000 km",
+        "approvalAuthority": "Austrian Einzelgenehmigung (Landespruefstelle)"
+      },
+      {
+        "country": "Netherlands",
+        "code": "NL",
+        "customsDutyPct": 10.0,
+        "otherStatutoryLevy": "2026 fixed gross BPM EUR 687 for 0 g/km BEV (fixed depreciation table starts at 3,000 km)",
+        "importVatPct": 21.0,
+        "compoundPctOnCif": 33.10,
+        "usedThreshold": "EU customs > 6 months AND > 6,000 km; Dutch BPM depreciation starts at 3,000 km (keep rules separate)",
+        "approvalAuthority": "RDW Lelystad individual M1 (EUR 1,986 from 2024 builds, EUR 1,128 pre-2024, EUR 650 reinspection)"
+      },
+      {
+        "country": "Poland",
+        "code": "PL",
+        "customsDutyPct": 10.0,
+        "otherStatutoryLevy": "0% BEV Akcyza art. 109a; 0% PHEV <= 2,000 cm3 art. 163a through 2029-12-31 (PUESC cert.); 35.3% CVD raises stack to 78.72%",
+        "importVatPct": 23.0,
+        "compoundPctOnCif": 35.30,
+        "usedThreshold": "Permanent registration > 6 months AND > 6,000 km",
+        "approvalAuthority": "TDT krajowe indywidualne dopuszczenie pojazdu"
+      }
+    ]
+  },
+  "dutchBpmFixedDepreciation2026": {
+    "grossZeroEmissionBpmEur": 687,
+    "minimumUsedOdometerKm": 3000,
+    "source": "Belastingdienst Netherlands, verified 2026-12-07",
+    "examples": [
+      { "monthsSinceFirstRegistration": 6, "depreciationPct": 28.5, "indicativePayableBpmEur": 491 },
+      { "monthsSinceFirstRegistration": 9, "depreciationPct": 33.0, "indicativePayableBpmEur": 460 },
+      { "monthsSinceFirstRegistration": 12, "depreciationPct": 36.0, "indicativePayableBpmEur": 440 }
+    ]
+  },
+  "spainFranceUsedAvailabilityScope": [
+    {
+      "model": "Li Auto i8",
+      "hubUrl": "https://www.sinoev.net/cars/li-i8?utm_source=github&utm_campaign=eu_import_v14_20261224",
+      "powertrainClass": "China-market BEV (not sold officially with EU CoC in Spain or France)",
+      "usedAvailabilityNote": "Available only via individual cross-border used-vehicle export sourcing once C/2025/330 (>6 months AND >6,000 km) is satisfied. No official Spanish retail MSRP or manufacturer EU warranty transfers; buyers must confirm national individual approval (ITV in Spain, RTI in France) and GB/T-to-CCS2 charging before deposit."
+    },
+    {
+      "model": "Fangchengbao Ti7 (BYD Leopard 7)",
+      "hubUrl": "https://www.sinoev.net/cars/byd-leopard-7-phev?utm_source=github&utm_campaign=eu_import_v14_20261224",
+      "powertrainClass": "China-market PHEV (dual naming: Fangchengbao Ti7 and BYD Leopard 7)",
+      "usedAvailabilityNote": "Verify exact powertrain, China VIN (LC0 prefix), and EU C/2025/330 used status before shipping to France or Spain. Qualifying used PHEVs (CN 8703 60 90) sit outside Regulation (EU) 2026/2614 new-hybrid safeguard quotas (191,780 units from 2026-12-01 to 2027-06-18). Confirm local single-vehicle approval, emissions files, and 3.7 kW single-phase AC GB/T wallbox limits."
+    }
+  ],
+  "sharedEuComplianceCaveats": {
+    "china180DayExportRule": "China 2026 used-car export rules require a manufacturer after-sales confirmation letter when export clearance is requested within 180 days of initial domestic registration.",
+    "categoryBWeightCeiling": "Directive 2006/126/EC caps Category B driving licences at 3,500 kg GVW. Large flagship PHEVs/EREVs such as ZEEKR 9X (3,615 to 3,660 kg GVW) exceed 3,500 kg prior to the Directive (EU) 2025/2205 transition in November 2029.",
+    "gbtCharging": "Domestic China vehicles use GB/T 20234.2 AC (typically ~3.7 kW single-phase on European 11 kW wallboxes) and GB/T 20234.3 DC requiring an active CCS2-to-GB/T adapter matched to the exact model year."
+  },
+  "multilingualQa": {
+    "nl": [
+      {
+        "q": "Wat is het verschil tussen de 3.000 km BPM-grens en de EU-douanegrens van 6.000 km?",
+        "a": "Voor Nederlandse BPM-afschrijving op het vaste 2026-tarief van EUR 687 voor BEV geldt 3.000 km of meer. Voor de EU-douanestatus gebruikt (C/2025/330) gelden beide voorwaarden: meer dan 6 maanden definitief geregistreerd EN meer dan 6.000 km."
+      }
+    ],
+    "de": [
+      {
+        "q": "Welche Einfuhrabgaben fallen 2026 fuer ein gebrauchtes China-BEV in Oesterreich an?",
+        "a": "Erfulllung von C/2025/330 (>6 Monate und >6.000 km): 10% EU-Zoll, 0% BEV-NoVA und 20% EUSt ergeben effektiv 32,00% auf den CIF-Wert. Unterhalb dieser Schwelle hebt ein Ausgleichszoll von 35,3% die Belastung auf 74,36%."
+      }
+    ],
+    "fr": [
+      {
+        "q": "Comment importer un vehicule electrique chinois d occasion en Suisse romande (FR-CH) en 2026?",
+        "a": "Transit T1 via les ports europeens pour rester hors droits compensateurs UE: 0% droit de douane, 4% impot automobile (AStG SR 641.51) et 8,1% TVA suisse, soit 12,424% cumules sur la valeur CIF, avec formulaire BAZG 13.20 A."
+      }
+    ],
+    "es": [
+      {
+        "q": "Esta disponible oficialmente el Li Auto i8 en Espana en 2026?",
+        "a": "No existe red oficial ni CoC europeo de fabrica para el Li Auto i8 en Espana. La compra solo es viable mediante exportacion individual de vehiculo usado bajo C/2025/330 (>6 meses y >6.000 km) y homologacion individual nacional."
+      }
+    ]
+  }
+}
