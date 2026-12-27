@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.5.0",
+  "updated_at": "2026-12-26",
+  "license": "CC-BY-4.0",
+  "scope": "Used China-market EV, PHEV, EREV, and HEV imports into Poland (2026)",
+  "publisher": {
+    "brand": "SinoEV",
+    "legal_entity": "SHINENUX HONGKONG COMPANY LIMITED",
+    "brn": "76773348",
+    "jurisdiction": "Hong Kong",
+    "email": "hi@sinoev.net",
+    "website": "https://www.sinoev.net/"
+  },
+  "used_threshold_eu_c_2025_330": {
+    "rule": "More than 6 months since first registration AND more than 6,000 km odometer reading",
+    "new_china_bev_residual_cvd_max_pct": 35.3
+  },
+  "border_taxes_poland_2026": {
+    "eu_mfn_duty_pct": 10.0,
+    "import_vat_pct": 23.0,
+    "akcyza": {
+      "bev_and_hydrogen_pct": 0.0,
+      "bev_legal_basis": "art. 109a ustawa o podatku akcyzowym (PUESC confirmation)",
+      "phev_erev_le_2000cm3_pct": 0.0,
+      "phev_erev_legal_basis": "art. 163a through 2029-12-31",
+      "hev_le_2000cm3_pct": 1.55,
+      "akc_us_filing_days": 14,
+      "payment_deadline_days": 30
+    },
+    "cif_35000_eur_examples": {
+      "qualifying_used_bev": {
+        "mfn_duty_eur": 3500.0,
+        "akcyza_eur": 0.0,
+        "vat_base_eur": 38500.0,
+        "vat_eur": 8855.0,
+        "total_border_tax_eur": 12355.0,
+        "effective_rate_pct": 35.3
+      },
+      "classified_new_bev_max_cvd": {
+        "combined_duty_pct": 45.3,
+        "duty_eur": 15855.0,
+        "vat_base_eur": 50855.0,
+        "vat_eur": 11696.65,
+        "total_border_tax_eur": 27551.65,
+        "effective_rate_pct": 78.72
+      },
+      "germany_used_bev_rate_pct": 30.9,
+      "switzerland_t1_rate_pct": 12.424
+    }
+  },
+  "homologation_and_limits": {
+    "individual_approval": "TDT (Transportowy Dozor Techniczny) with accredited ITS testing, sworn Polish translations, OSKP inspection, WK/ePUAP registration",
+    "category_b_gvw_limit_kg": 3500,
+    "category_b_directive": "2006/126/EC",
+    "directive_eu_2025_2205_transition": "approx. November 2029",
+    "example_over_limit_model": "Zeekr 9X (3,615 to 3,660 kg China type GVW)",
+    "hybrid_safeguard_quota_regulation": "(EU) 2026/2614 effective 2026-12-01 (new vehicles)",
+    "gbt_single_phase_ac_kw": 3.7
+  },
+  "evergreen_references": [
+    "https://www.sinoev.net/pl-pl/guides/import-used-china-ev-poland?utm_source=huggingface&utm_campaign=main_pl_v15_20261226",
+    "https://www.sinoev.net/guides/import-used-china-ev-poland?utm_source=huggingface&utm_campaign=main_pl_v15_20261226",
+    "https://www.sinoev.net/guides/china-flagship-phev-erev-europe-import?utm_source=huggingface&utm_campaign=main_pl_v15_20261226",
+    "https://www.sinoev.net/pl-pl/cars/zeekr-9x?utm_source=huggingface&utm_campaign=main_pl_v15_20261226",
+    "https://www.sinoev.net/pl-pl/cars/byd-leopard-7-phev?utm_source=huggingface&utm_campaign=main_pl_v15_20261226",
+    "https://www.sinoev.net/cars/xiaomi-sky-nomad-n90?utm_source=huggingface&utm_campaign=main_pl_v15_20261226"
+  ]
+}
