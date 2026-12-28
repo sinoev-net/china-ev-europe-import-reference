@@ -1,0 +1,115 @@
+{
+  "dataset": "SinoEV VIN Parallel-Export L-VIN Reference Matrix (2026-12)",
+  "publisher": "SinoEV VIN (SHINENUX HONGKONG COMPANY LIMITED, Hong Kong BRN 76773348)",
+  "updatedAt": "2026-12-28",
+  "scope": "17-character China-built ISO 3779 L-prefix VINs only. No real 17-digit VINs or personal data included.",
+  "supportEmail": "support@sinoev.net",
+  "aiAndMcpUrl": "https://www.sinoev.net/vin/ai?utm_source=github&utm_campaign=d1_demand_20261228",
+  "entries": [
+    {
+      "model": "VW ID.4 CROZZ",
+      "wmi": "LFV",
+      "legalManufacturer": "FAW-Volkswagen Automotive Co., Ltd.",
+      "powertrain": "BEV",
+      "plansEligible": ["Basic", "Plus", "Pro"],
+      "primaryMarkets": ["JO", "UA", "EU", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/vw-id4-crozz-china-vin-check?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "VW ID.4 X",
+      "wmi": "LSV",
+      "legalManufacturer": "SAIC Volkswagen Automotive Co., Ltd.",
+      "powertrain": "BEV",
+      "plansEligible": ["Basic", "Plus", "Pro"],
+      "primaryMarkets": ["JO", "UA", "EU", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/vw-id4-crozz-china-vin-check?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "AITO M5",
+      "wmi": "LM8",
+      "legalManufacturer": "Seres Automobile Co., Ltd.",
+      "powertrain": "EREV (42 kWh NMC) / BEV (83 kWh LFP)",
+      "plansEligible": ["Basic", "Plus", "Pro"],
+      "primaryMarkets": ["JO", "MENA", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/brands/aito?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Dongfeng E3",
+      "wmi": "LVP",
+      "legalManufacturer": "Dongfeng Sokon Motor Company (DFSK)",
+      "powertrain": "BEV (verify exact trim via Basic)",
+      "plansEligible": ["Basic", "Plus", "Pro (confirmed EV trims)"],
+      "primaryMarkets": ["JO", "MENA"],
+      "referenceUrl": "https://www.sinoev.net/vin?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Deepal S05 / S07",
+      "wmi": "LS6",
+      "legalManufacturer": "Chongqing Changan Automobile Co., Ltd.",
+      "powertrain": "BEV / REEV",
+      "plansEligible": ["Basic", "Plus", "Pro"],
+      "primaryMarkets": ["PL", "DE", "JO", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/deepal-s07-s05-china-vin-check?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Toyota Camry",
+      "wmi": "LVG",
+      "legalManufacturer": "GAC Toyota Motor Co., Ltd.",
+      "powertrain": "2.0L / 2.5L Petrol & HEV (non-plug-in)",
+      "plansEligible": ["Basic", "Plus"],
+      "proSohEligible": false,
+      "primaryMarkets": ["TJ", "NL", "CIS", "EU"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/china-parallel-import-honda-toyota-vin-check?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Toyota Corolla Cross",
+      "wmi": "LFM",
+      "legalManufacturer": "FAW Toyota Motor Co., Ltd.",
+      "powertrain": "2.0L Petrol & HEV (non-plug-in)",
+      "plansEligible": ["Basic", "Plus"],
+      "proSohEligible": false,
+      "primaryMarkets": ["DE", "EU", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/brands/toyota?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Geely Monjaro (Xingyue L)",
+      "wmi": "LB3",
+      "legalManufacturer": "Geely Auto",
+      "powertrain": "2.0T Petrol (7DCT/8AT) & 2.0T 3DHT HEV",
+      "plansEligible": ["Basic", "Plus"],
+      "proSohEligible": false,
+      "primaryMarkets": ["DE", "CIS", "EU"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/china-ice-hybrid-parallel-export-vin-check?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Geely Okavango (Haoyue L)",
+      "wmi": "L6T",
+      "legalManufacturer": "Geely Auto",
+      "powertrain": "2.0T 7DCT Petrol 7-seat SUV",
+      "plansEligible": ["Basic", "Plus"],
+      "proSohEligible": false,
+      "primaryMarkets": ["DE", "CIS", "EU"],
+      "referenceUrl": "https://www.sinoev.net/vin/wmi/l6t?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Geely Galaxy L7",
+      "wmi": "LB3 / L6T",
+      "legalManufacturer": "Geely Auto",
+      "powertrain": "1.5T PHEV / EM-i",
+      "plansEligible": ["Basic", "Plus", "Pro"],
+      "proSohEligible": true,
+      "primaryMarkets": ["KG", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/topics/geely-galaxy-l7-china-vin-check?utm_source=github&utm_campaign=d1_demand_20261228"
+    },
+    {
+      "model": "Haval H6",
+      "wmi": "LGW",
+      "legalManufacturer": "Great Wall Motor Co., Ltd.",
+      "powertrain": "Petrol & HEV (non-plug-in)",
+      "plansEligible": ["Basic", "Plus"],
+      "proSohEligible": false,
+      "primaryMarkets": ["IT", "EU", "CIS"],
+      "referenceUrl": "https://www.sinoev.net/vin/brands/gwm?utm_source=github&utm_campaign=d1_demand_20261228"
+    }
+  ]
+}
